@@ -1,0 +1,65 @@
+name: Deploy Low Tide to GitHub Pages
+
+"on":
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Extract Low Tide source archive if present
+        run: |
+          if [ -f longtail-lowtide.zip ]; then
+            mkdir -p /tmp/lowtide-src
+            unzip -q longtail-lowtide.zip -d /tmp/lowtide-src
+            rm -rf /tmp/lowtide-src/__MACOSX /tmp/lowtide-src/.git
+            find /tmp/lowtide-src -maxdepth 3 -print | sort
+            entries=$(find /tmp/lowtide-src -mindepth 1 -maxdepth 1 | wc -l)
+            first=$(find /tmp/lowtide-src -mindepth 1 -maxdepth 1 | head -n 1)
+            if [ "$entries" -eq 1 ] && [ -d "$first" ]; then
+              src="$first"
+            else
+              src=/tmp/lowtide-src
+            fi
+            rm -rf "$src/.git"
+            cp -a "$src"/. ./
+            rm -f longtail-lowtide.zip
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            if ! git diff --cached --quiet; then
+              git commit -m "Add Low Tide source files"
+              git push
+            fi
+          fi
+      - name: Prepare site
+        run: |
+          mkdir -p _site
+          rsync -a --exclude .git --exclude .github --exclude _site ./ _site/
+          ls -la _site
+          find _site -maxdepth 3 -name index.html -print
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
