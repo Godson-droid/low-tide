@@ -1,0 +1,862 @@
+{
+ "fetchedAt": "2026-12-15T04:13:46.110Z",
+ "source": "keyless CoinGecko GeckoTerminal public API, no Demo key run",
+ "runs": {
+  "TWO": {
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pools": 35,
+   "totalReserveUsd": 518428.28870000003,
+   "positionUsd": 10250,
+   "checks": {
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "mintAuthorityPresent": false,
+    "supplyRaw": "958943048274584",
+    "decimals": 6,
+    "isInitialized": true,
+    "freezeAuthorityPresent": false,
+    "supplyUi": 958943048.274584,
+    "holders": null,
+    "holderError": "Solana RPC getTokenLargestAccounts failed: Too many requests for a specific RPC call",
+    "ownerProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+   },
+   "verdict": "EXPENSIVE EXIT",
+   "complete": true,
+   "allocatedUsd": 10250,
+   "unallocatedUsd": 0,
+   "routedModelCostBps": 477.1738840882963,
+   "stressedComplete": true,
+   "stressedModelCostBps": 891.9468411005747,
+   "ladder": {
+    "positionUsd": 10250,
+    "splits": [
+     {
+      "chunks": 1,
+      "chunkUsd": 10250,
+      "outUsdPerChunk": 9367.898849,
+      "totalOutUsd": 9367.898849,
+      "costUsd": 882.1011510000008,
+      "costBps": 860.5864887804881,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 454.2982943493331,
+      "savingUsdVsSingle": 0,
+      "savingBpsVsSingle": 0
+     },
+     {
+      "chunks": 2,
+      "chunkUsd": 5125,
+      "outUsdPerChunk": 4779.493633,
+      "totalOutUsd": 9558.987266,
+      "costUsd": 691.0127339999999,
+      "costBps": 674.1587648780489,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 259.5830164103851,
+      "savingUsdVsSingle": 191.08841700000085,
+      "savingBpsVsSingle": 186.4277239024392
+     },
+     {
+      "chunks": 4,
+      "chunkUsd": 2562.5,
+      "outUsdPerChunk": 2414.672538,
+      "totalOutUsd": 9658.690152,
+      "costUsd": 591.3098480000008,
+      "costBps": 576.8876565853665,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "Meteora DLMM",
+       "BisonFi",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 245.40466336480458,
+      "savingUsdVsSingle": 290.79130299999997,
+      "savingBpsVsSingle": 283.69883219512167
+     },
+     {
+      "chunks": 8,
+      "chunkUsd": 1281.25,
+      "outUsdPerChunk": 1213.903519,
+      "totalOutUsd": 9711.228152,
+      "costUsd": 538.7718480000003,
+      "costBps": 525.6310712195123,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "Whirlpool",
+       "Raydium CLMM"
+      ],
+      "priceImpactBps": 93.77190766244111,
+      "savingUsdVsSingle": 343.32930300000044,
+      "savingBpsVsSingle": 334.9554175609759
+     },
+     {
+      "chunks": 16,
+      "chunkUsd": 640.625,
+      "outUsdPerChunk": 607.296092,
+      "totalOutUsd": 9716.737472,
+      "costUsd": 533.2625279999993,
+      "costBps": 520.2561248780479,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 88.15196137970061,
+      "savingUsdVsSingle": 348.83862300000146,
+      "savingBpsVsSingle": 340.33036390244024
+     }
+    ],
+    "single": {
+     "chunks": 1,
+     "chunkUsd": 10250,
+     "outUsdPerChunk": 9367.898849,
+     "totalOutUsd": 9367.898849,
+     "costUsd": 882.1011510000008,
+     "costBps": 860.5864887804881,
+     "routeLabels": [
+      "Meteora DLMM",
+      "Pump.fun Amm",
+      "BisonFi",
+      "Whirlpool"
+     ],
+     "priceImpactBps": 454.2982943493331,
+     "savingUsdVsSingle": 0,
+     "savingBpsVsSingle": 0
+    },
+    "best": {
+     "chunks": 16,
+     "chunkUsd": 640.625,
+     "outUsdPerChunk": 607.296092,
+     "totalOutUsd": 9716.737472,
+     "costUsd": 533.2625279999993,
+     "costBps": 520.2561248780479,
+     "routeLabels": [
+      "Pump.fun Amm",
+      "Whirlpool"
+     ],
+     "priceImpactBps": 88.15196137970061,
+     "savingUsdVsSingle": 348.83862300000146,
+     "savingBpsVsSingle": 340.33036390244024
+    },
+    "assumption": "split proceeds assume the chunk quote refreshes between chunks; spacing the exit across time is what makes that plausible, price movement can erase it"
+   },
+   "allocations": [
+    {
+     "name": "TWO / SOL",
+     "allocatedUsd": 5791.25,
+     "share": 0.565,
+     "costBps": 475.0691417878194
+    },
+    {
+     "name": "TWO / SOL",
+     "allocatedUsd": 3690,
+     "share": 0.36,
+     "costBps": 472.15496254221176
+    },
+    {
+     "name": "TWO / SOL",
+     "allocatedUsd": 205,
+     "share": 0.02,
+     "costBps": 513.0222822877665
+    },
+    {
+     "name": "TWO / SOL",
+     "allocatedUsd": 153.75,
+     "share": 0.015,
+     "costBps": 506.90340148762107
+    },
+    {
+     "name": "TWO / USDC",
+     "allocatedUsd": 153.75,
+     "share": 0.015,
+     "costBps": 483.3919777172746
+    },
+    {
+     "name": "TWO / USDC",
+     "allocatedUsd": 102.5,
+     "share": 0.01,
+     "costBps": 401.0482733529391
+    },
+    {
+     "name": "TWO / USDC",
+     "allocatedUsd": 51.25,
+     "share": 0.005,
+     "costBps": 346.48875402899506
+    },
+    {
+     "name": "TWO / MM",
+     "allocatedUsd": 51.25,
+     "share": 0.005,
+     "costBps": 898.7321350379367
+    },
+    {
+     "name": "TWO / USDC",
+     "allocatedUsd": 51.25,
+     "share": 0.005,
+     "costBps": 686.5137900574318
+    }
+   ]
+  },
+  "Punch": {
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pools": 31,
+   "totalReserveUsd": 968029.5941,
+   "positionUsd": 19250,
+   "checks": {
+    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "mintAuthorityPresent": false,
+    "supplyRaw": "999663576587640",
+    "decimals": 6,
+    "isInitialized": true,
+    "freezeAuthorityPresent": false,
+    "supplyUi": 999663576.58764,
+    "holders": null,
+    "holderError": "Solana RPC getTokenLargestAccounts failed: Too many requests for a specific RPC call",
+    "ownerProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+   },
+   "verdict": "EXPENSIVE EXIT",
+   "complete": true,
+   "allocatedUsd": 19250,
+   "unallocatedUsd": 0,
+   "routedModelCostBps": 1007.1649004470341,
+   "stressedComplete": true,
+   "stressedModelCostBps": 1820.60980014066,
+   "ladder": {
+    "positionUsd": 19250,
+    "splits": [
+     {
+      "chunks": 1,
+      "chunkUsd": 19250,
+      "outUsdPerChunk": 17460.627647,
+      "totalOutUsd": 17460.627647,
+      "costUsd": 1789.3723529999988,
+      "costBps": 929.5440794805188,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 944.7373236235202,
+      "savingUsdVsSingle": 0,
+      "savingBpsVsSingle": 0
+     },
+     {
+      "chunks": 2,
+      "chunkUsd": 9625,
+      "outUsdPerChunk": 9095.503062,
+      "totalOutUsd": 18191.006124,
+      "costUsd": 1058.9938760000005,
+      "costBps": 550.1266888311695,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "Meteora DLMM",
+       "BisonFi",
+       "GoonFi V2"
+      ],
+      "priceImpactBps": 565.9554667436067,
+      "savingUsdVsSingle": 730.3784769999984,
+      "savingBpsVsSingle": 379.4173906493493
+     },
+     {
+      "chunks": 4,
+      "chunkUsd": 4812.5,
+      "outUsdPerChunk": 4648.834563,
+      "totalOutUsd": 18595.338252,
+      "costUsd": 654.6617479999986,
+      "costBps": 340.0840249350645,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 356.2646296451235,
+      "savingUsdVsSingle": 1134.7106050000002,
+      "savingBpsVsSingle": 589.4600545454543
+     },
+     {
+      "chunks": 8,
+      "chunkUsd": 2406.25,
+      "outUsdPerChunk": 2350.371845,
+      "totalOutUsd": 18802.97476,
+      "costUsd": 447.02523999999903,
+      "costBps": 232.22090389610318,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 248.58218207164308,
+      "savingUsdVsSingle": 1342.3471129999998,
+      "savingBpsVsSingle": 697.3231755844156
+     },
+     {
+      "chunks": 16,
+      "chunkUsd": 1203.125,
+      "outUsdPerChunk": 1182.961906,
+      "totalOutUsd": 18927.390496,
+      "costUsd": 322.609504,
+      "costBps": 167.58935272727317,
+      "routeLabels": [
+       "Meteora DLMM",
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 219.66479874514542,
+      "savingUsdVsSingle": 1466.7628489999988,
+      "savingBpsVsSingle": 761.9547267532456
+     }
+    ],
+    "single": {
+     "chunks": 1,
+     "chunkUsd": 19250,
+     "outUsdPerChunk": 17460.627647,
+     "totalOutUsd": 17460.627647,
+     "costUsd": 1789.3723529999988,
+     "costBps": 929.5440794805188,
+     "routeLabels": [
+      "Meteora DLMM",
+      "Pump.fun Amm",
+      "BisonFi"
+     ],
+     "priceImpactBps": 944.7373236235202,
+     "savingUsdVsSingle": 0,
+     "savingBpsVsSingle": 0
+    },
+    "best": {
+     "chunks": 16,
+     "chunkUsd": 1203.125,
+     "outUsdPerChunk": 1182.961906,
+     "totalOutUsd": 18927.390496,
+     "costUsd": 322.609504,
+     "costBps": 167.58935272727317,
+     "routeLabels": [
+      "Meteora DLMM",
+      "Pump.fun Amm",
+      "BisonFi"
+     ],
+     "priceImpactBps": 219.66479874514542,
+     "savingUsdVsSingle": 1466.7628489999988,
+     "savingBpsVsSingle": 761.9547267532456
+    },
+    "assumption": "split proceeds assume the chunk quote refreshes between chunks; spacing the exit across time is what makes that plausible, price movement can erase it"
+   },
+   "allocations": [
+    {
+     "name": "Punch / SOL",
+     "allocatedUsd": 14341.25,
+     "share": 0.745,
+     "costBps": 998.3026926596601
+    },
+    {
+     "name": "Punch / SOL",
+     "allocatedUsd": 3753.75,
+     "share": 0.195,
+     "costBps": 998.5290347976286
+    },
+    {
+     "name": "Punch / SOL",
+     "allocatedUsd": 577.5,
+     "share": 0.03,
+     "costBps": 1030.1350844234958
+    },
+    {
+     "name": "Punch / SOL",
+     "allocatedUsd": 192.5,
+     "share": 0.01,
+     "costBps": 823.9529163313142
+    },
+    {
+     "name": "Punch / USDC",
+     "allocatedUsd": 96.25,
+     "share": 0.005,
+     "costBps": 1305.5934410807477
+    },
+    {
+     "name": "Punch / SOL",
+     "allocatedUsd": 96.25,
+     "share": 0.005,
+     "costBps": 1800.6207222815676
+    },
+    {
+     "name": "Bodie / Punch",
+     "allocatedUsd": 96.25,
+     "share": 0.005,
+     "costBps": 1369.2177504122387
+    },
+    {
+     "name": "Tama / Punch",
+     "allocatedUsd": 96.25,
+     "share": 0.005,
+     "costBps": 1439.0982730317364
+    }
+   ]
+  },
+  "snowball": {
+   "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+   "pools": 34,
+   "totalReserveUsd": 188679.4213000001,
+   "positionUsd": 3750,
+   "checks": {
+    "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+    "mintAuthorityPresent": false,
+    "supplyRaw": "939886679440563",
+    "decimals": 6,
+    "isInitialized": true,
+    "freezeAuthorityPresent": false,
+    "supplyUi": 939886679.440563,
+    "holders": null,
+    "holderError": "Solana RPC getTokenLargestAccounts failed: Too many requests for a specific RPC call",
+    "ownerProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+   },
+   "verdict": "EXPENSIVE EXIT",
+   "complete": true,
+   "allocatedUsd": 3750,
+   "unallocatedUsd": 0,
+   "routedModelCostBps": 583.9485900115711,
+   "stressedComplete": true,
+   "stressedModelCostBps": 1089.4343129690449,
+   "ladder": {
+    "positionUsd": 3750,
+    "splits": [
+     {
+      "chunks": 1,
+      "chunkUsd": 3750,
+      "outUsdPerChunk": 3525.393933,
+      "totalOutUsd": 3525.393933,
+      "costUsd": 224.60606700000017,
+      "costBps": 598.9495119999999,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 587.3519533089359,
+      "savingUsdVsSingle": 0,
+      "savingBpsVsSingle": 0
+     },
+     {
+      "chunks": 2,
+      "chunkUsd": 1875,
+      "outUsdPerChunk": 1815.897223,
+      "totalOutUsd": 3631.794446,
+      "costUsd": 118.20555400000012,
+      "costBps": 315.21481066666746,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 303.26722408560454,
+      "savingUsdVsSingle": 106.40051300000005,
+      "savingBpsVsSingle": 283.73470133333245
+     },
+     {
+      "chunks": 4,
+      "chunkUsd": 937.5,
+      "outUsdPerChunk": 921.808,
+      "totalOutUsd": 3687.232,
+      "costUsd": 62.76800000000003,
+      "costBps": 167.38133333333295,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "Scorch"
+      ],
+      "priceImpactBps": 155.25137272267867,
+      "savingUsdVsSingle": 161.83806700000014,
+      "savingBpsVsSingle": 431.568178666667
+     },
+     {
+      "chunks": 8,
+      "chunkUsd": 468.75,
+      "outUsdPerChunk": 464.432602,
+      "totalOutUsd": 3715.460816,
+      "costUsd": 34.539184000000205,
+      "costBps": 92.10449066666682,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 79.88166515092362,
+      "savingUsdVsSingle": 190.06688299999996,
+      "savingBpsVsSingle": 506.8450213333331
+     },
+     {
+      "chunks": 16,
+      "chunkUsd": 234.375,
+      "outUsdPerChunk": 233.110023,
+      "totalOutUsd": 3729.760368,
+      "costUsd": 20.2396319999998,
+      "costBps": 53.972351999999056,
+      "routeLabels": [
+       "Pump.fun Amm",
+       "BisonFi"
+      ],
+      "priceImpactBps": 41.70248495014982,
+      "savingUsdVsSingle": 204.36643500000037,
+      "savingBpsVsSingle": 544.9771600000008
+     }
+    ],
+    "single": {
+     "chunks": 1,
+     "chunkUsd": 3750,
+     "outUsdPerChunk": 3525.393933,
+     "totalOutUsd": 3525.393933,
+     "costUsd": 224.60606700000017,
+     "costBps": 598.9495119999999,
+     "routeLabels": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ],
+     "priceImpactBps": 587.3519533089359,
+     "savingUsdVsSingle": 0,
+     "savingBpsVsSingle": 0
+    },
+    "best": {
+     "chunks": 16,
+     "chunkUsd": 234.375,
+     "outUsdPerChunk": 233.110023,
+     "totalOutUsd": 3729.760368,
+     "costUsd": 20.2396319999998,
+     "costBps": 53.972351999999056,
+     "routeLabels": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ],
+     "priceImpactBps": 41.70248495014982,
+     "savingUsdVsSingle": 204.36643500000037,
+     "savingBpsVsSingle": 544.9771600000008
+    },
+    "assumption": "split proceeds assume the chunk quote refreshes between chunks; spacing the exit across time is what makes that plausible, price movement can erase it"
+   },
+   "allocations": [
+    {
+     "name": "snowball / SOL",
+     "allocatedUsd": 3562.5,
+     "share": 0.95,
+     "costBps": 577.8720945639169
+    },
+    {
+     "name": "SNOWFLAKE / snowball",
+     "allocatedUsd": 56.25,
+     "share": 0.015,
+     "costBps": 653.8158669123466
+    },
+    {
+     "name": "snowball / neet",
+     "allocatedUsd": 37.5,
+     "share": 0.01,
+     "costBps": 656.7993112342417
+    },
+    {
+     "name": "SNOWFLAKE / snowball",
+     "allocatedUsd": 37.5,
+     "share": 0.01,
+     "costBps": 617.5627112533087
+    },
+    {
+     "name": "snowball / SOL",
+     "allocatedUsd": 18.75,
+     "share": 0.005,
+     "costBps": 992.2168280019888
+    },
+    {
+     "name": "snowball / Circuit",
+     "allocatedUsd": 18.75,
+     "share": 0.005,
+     "costBps": 517.0952968812154
+    },
+    {
+     "name": "snowball / STEPPAS",
+     "allocatedUsd": 18.75,
+     "share": 0.005,
+     "costBps": 974.536264574787
+    }
+   ]
+  },
+  "ETCHY": {
+   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+   "pools": 33,
+   "totalReserveUsd": 674347.3097000001,
+   "positionUsd": 13500,
+   "checks": {
+    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+    "mintAuthorityPresent": false,
+    "supplyRaw": "865352126708427",
+    "decimals": 6,
+    "isInitialized": true,
+    "freezeAuthorityPresent": false,
+    "supplyUi": 865352126.708427,
+    "holders": null,
+    "holderError": "Solana RPC getTokenLargestAccounts failed: Too many requests for a specific RPC call",
+    "ownerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+   },
+   "verdict": "EXPENSIVE EXIT",
+   "complete": true,
+   "allocatedUsd": 13500,
+   "unallocatedUsd": 0,
+   "routedModelCostBps": 477.51696264969524,
+   "stressedComplete": true,
+   "stressedModelCostBps": 899.926738308091,
+   "ladder": {
+    "positionUsd": 13500,
+    "splits": [
+     {
+      "chunks": 1,
+      "chunkUsd": 13500,
+      "outUsdPerChunk": 12903.251323,
+      "totalOutUsd": 12903.251323,
+      "costUsd": 596.7486769999996,
+      "costBps": 442.0360570370363,
+      "routeLabels": [
+       "Meteora DLMM",
+       "BisonFi",
+       "Meteora DAMM v2",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 597.1214041003246,
+      "savingUsdVsSingle": 0,
+      "savingBpsVsSingle": 0
+     },
+     {
+      "chunks": 2,
+      "chunkUsd": 6750,
+      "outUsdPerChunk": 6583.479899,
+      "totalOutUsd": 13166.959798,
+      "costUsd": 333.04020200000014,
+      "costBps": 246.69644592592576,
+      "routeLabels": [
+       "Meteora DLMM",
+       "BisonFi",
+       "Meteora DAMM v2",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 404.9513290499431,
+      "savingUsdVsSingle": 263.70847499999945,
+      "savingBpsVsSingle": 195.33961111111054
+     },
+     {
+      "chunks": 4,
+      "chunkUsd": 3375,
+      "outUsdPerChunk": 3326.275259,
+      "totalOutUsd": 13305.101036,
+      "costUsd": 194.89896399999998,
+      "costBps": 144.36960296296263,
+      "routeLabels": [
+       "Meteora DLMM",
+       "BisonFi",
+       "Meteora DAMM v2",
+       "Whirlpool"
+      ],
+      "priceImpactBps": 304.28481814614065,
+      "savingUsdVsSingle": 401.8497129999996,
+      "savingBpsVsSingle": 297.66645407407367
+     },
+     {
+      "chunks": 8,
+      "chunkUsd": 1687.5,
+      "outUsdPerChunk": 1671.04173,
+      "totalOutUsd": 13368.33384,
+      "costUsd": 131.66616000000067,
+      "costBps": 97.5304888888895,
+      "routeLabels": [
+       "Meteora DAMM v2",
+       "Whirlpool",
+       "GoonFi V2",
+       "Meteora DLMM",
+       "BisonFi"
+      ],
+      "priceImpactBps": 258.205704874085,
+      "savingUsdVsSingle": 465.0825169999989,
+      "savingBpsVsSingle": 344.50556814814684
+     },
+     {
+      "chunks": 16,
+      "chunkUsd": 843.75,
+      "outUsdPerChunk": 835.749545,
+      "totalOutUsd": 13371.99272,
+      "costUsd": 128.0072799999998,
+      "costBps": 94.82020740740782,
+      "routeLabels": [
+       "Meteora DLMM",
+       "BisonFi"
+      ],
+      "priceImpactBps": 255.5393997655163,
+      "savingUsdVsSingle": 468.7413969999998,
+      "savingBpsVsSingle": 347.21584962962845
+     }
+    ],
+    "single": {
+     "chunks": 1,
+     "chunkUsd": 13500,
+     "outUsdPerChunk": 12903.251323,
+     "totalOutUsd": 12903.251323,
+     "costUsd": 596.7486769999996,
+     "costBps": 442.0360570370363,
+     "routeLabels": [
+      "Meteora DLMM",
+      "BisonFi",
+      "Meteora DAMM v2",
+      "Whirlpool"
+     ],
+     "priceImpactBps": 597.1214041003246,
+     "savingUsdVsSingle": 0,
+     "savingBpsVsSingle": 0
+    },
+    "best": {
+     "chunks": 16,
+     "chunkUsd": 843.75,
+     "outUsdPerChunk": 835.749545,
+     "totalOutUsd": 13371.99272,
+     "costUsd": 128.0072799999998,
+     "costBps": 94.82020740740782,
+     "routeLabels": [
+      "Meteora DLMM",
+      "BisonFi"
+     ],
+     "priceImpactBps": 255.5393997655163,
+     "savingUsdVsSingle": 468.7413969999998,
+     "savingBpsVsSingle": 347.21584962962845
+    },
+    "assumption": "split proceeds assume the chunk quote refreshes between chunks; spacing the exit across time is what makes that plausible, price movement can erase it"
+   },
+   "allocations": [
+    {
+     "name": "ETCHY / SOL",
+     "allocatedUsd": 5400,
+     "share": 0.4,
+     "costBps": 464.3687155841151
+    },
+    {
+     "name": "ETCHY / WBTC",
+     "allocatedUsd": 4860,
+     "share": 0.36,
+     "costBps": 462.78167873871985
+    },
+    {
+     "name": "YHCTE / ETCHY",
+     "allocatedUsd": 945,
+     "share": 0.07,
+     "costBps": 473.15262278732763
+    },
+    {
+     "name": "ETCHY / SOL",
+     "allocatedUsd": 877.5,
+     "share": 0.065,
+     "costBps": 458.153966660036
+    },
+    {
+     "name": "ETCHY / SOL",
+     "allocatedUsd": 135,
+     "share": 0.01,
+     "costBps": 573.4698368674658
+    },
+    {
+     "name": "ETCHY / SOL",
+     "allocatedUsd": 135,
+     "share": 0.01,
+     "costBps": 558.4947019860867
+    },
+    {
+     "name": "ETCHY / SOL",
+     "allocatedUsd": 135,
+     "share": 0.01,
+     "costBps": 390.0885919849602
+    },
+    {
+     "name": "ETCHY / USDC",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 445.3760013400833
+    },
+    {
+     "name": "ROOLES / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 638.8081851757362
+    },
+    {
+     "name": "RUNE10 / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 603.639846051829
+    },
+    {
+     "name": "DUSKLAND / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 584.6961886170237
+    },
+    {
+     "name": "ESTR / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 654.1312543577267
+    },
+    {
+     "name": "EBALL / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 644.7097735703709
+    },
+    {
+     "name": "ESTR / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 664.7978416987281
+    },
+    {
+     "name": "ETY25 / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 677.975354056536
+    },
+    {
+     "name": "ESTR / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 661.0156517589419
+    },
+    {
+     "name": "ETCHY25 / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 672.1723978839701
+    },
+    {
+     "name": "RUNE10 / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 651.2629607308422
+    },
+    {
+     "name": "ETCHY / USDC",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 886.7358195863558
+    },
+    {
+     "name": "ECAT / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 420.6896661153476
+    },
+    {
+     "name": "YHCTE / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 495.2556430677183
+    },
+    {
+     "name": "YHCTE / ETCHY",
+     "allocatedUsd": 67.5,
+     "share": 0.005,
+     "costBps": 708.1032827307225
+    }
+   ]
+  }
+ }
+}

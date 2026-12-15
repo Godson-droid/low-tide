@@ -1,0 +1,45 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#eef3f6;color:#10222e;display:flex}
+.side{width:250px;flex:0 0 250px;background:linear-gradient(180deg,#07293d,#0a3d57 60%,#0d5a74);color:#e8f6fb;padding:28px 22px;display:flex;flex-direction:column;gap:18px;position:sticky;top:0;height:100vh}
+.brand{font-size:28px;font-weight:800;letter-spacing:-.5px}.mark{color:#39d0c4}
+.tag{color:#b9d9e6;line-height:1.55;font-size:14px}
+nav{display:flex;flex-direction:column;gap:6px}nav a{color:#cfeaf3;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600}nav a.on,nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.sidefoot{margin-top:auto;font-size:12px;color:#9fc6d6;line-height:1.6}
+main{flex:1;min-width:0;padding:22px;display:flex;flex-direction:column;gap:18px}
+.hero{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(120deg,#06283d,#0a4a66 55%,#0e7d8c);color:#fff;box-shadow:0 18px 40px rgba(6,40,61,.25)}
+#tide{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.heroIn{position:relative;padding:34px 36px 22px}
+.kicker{font-size:11px;letter-spacing:.18em;color:#8fe3da;font-weight:700}
+h1{font-size:44px;margin:10px 0 22px;letter-spacing:-1px}
+.heroNums{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.heroNums label{display:block;font-size:12px;color:#b9d9e6;margin-bottom:6px}
+.heroNums strong{font-size:30px;font-variant-numeric:tabular-nums}
+.ticker{position:relative;border-top:1px solid rgba(255,255,255,.18);overflow:hidden;white-space:nowrap;padding:10px 0;background:rgba(0,0,0,.18)}
+#tickerTrack{display:inline-block;animation:tick 38s linear infinite;font-variant-numeric:tabular-nums;font-size:13px;color:#d8f3f7}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.grid{display:grid;grid-template-columns:320px 1fr;gap:18px}
+.panel{background:#fff;border-radius:18px;padding:22px;box-shadow:0 6px 22px rgba(16,34,46,.07)}
+.allocPanel{grid-column:2}
+h2{margin:0 0 8px;font-size:20px;letter-spacing:-.3px}.sub,.note{color:#5a7182;font-size:13px;line-height:1.55}
+.tokens{display:flex;gap:8px;margin:12px 0}.tokens button{flex:1;padding:10px;border-radius:12px;border:1px solid #cfe0e8;background:#f4f9fb;font-weight:800;cursor:pointer}
+.tokens button.on{background:#0a4a66;color:#fff;border-color:#0a4a66}
+.fld{display:block;font-size:13px;font-weight:650;margin:16px 0}.fld output{float:right;color:#0e7d8c;font-variant-numeric:tabular-nums}
+.fld input[type=text],.fld input:not([type=range]){width:100%;margin-top:6px;padding:10px;border:1px solid #cfe0e8;border-radius:10px;font-size:12px}
+input[type=range]{width:100%;accent-color:#0e7d8c;margin-top:10px}
+#refresh{width:100%;padding:12px;border:0;border-radius:12px;background:#0e7d8c;color:#fff;font-weight:800;cursor:pointer}
+#curve{width:100%;height:auto}
+.legend{font-size:13px;color:#5a7182}.sw{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin:0 6px 2px 14px}.sw.single{background:#e0653a}.sw.routed{background:#0e7d8c}
+.alloc{margin:14px 0}.allocHead{display:flex;justify-content:space-between;font-size:14px;font-variant-numeric:tabular-nums}
+.bar{height:14px;background:#e6eff3;border-radius:8px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#0a4a66,#39d0c4);transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.unalloc{font-weight:700;color:#b3401e}
+.tblWrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th{text-align:left;color:#5a7182;font-size:12px;padding:10px 8px;border-bottom:2px solid #e6eff3}td{padding:11px 8px;border-bottom:1px solid #eef3f6}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;line-height:1.6;font-size:14px}
+@media(max-width:900px){body{flex-direction:column}.side{width:auto;flex:none;height:auto;position:static}.grid{grid-template-columns:1fr}.allocPanel{grid-column:1}.heroNums{grid-template-columns:repeat(2,1fr)}h1{font-size:32px}.cols{grid-template-columns:1fr}main{padding:14px}}
+#exportPlan{margin-top:12px;padding:10px 16px;border:1px solid #0e7d8c;border-radius:10px;background:#fff;color:#0a4a66;font-weight:800;cursor:pointer}
+#schedule h3{margin:18px 0 8px;font-size:15px}
+.bestRow{background:#e7f7f4;font-weight:700}
+#walletLoad{padding:11px 18px;border:0;border-radius:12px;background:#0a4a66;color:#fff;font-weight:800;cursor:pointer;margin-bottom:12px}
+#walletOut .allocHead{padding:8px 0;border-bottom:1px solid #eef3f6;gap:12px}
+#walletOut button{padding:7px 12px;border:1px solid #0e7d8c;border-radius:9px;background:#fff;color:#0a4a66;font-weight:800;cursor:pointer}
+.tokens{flex-wrap:wrap}.tokens button{min-width:70px}

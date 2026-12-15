@@ -1,0 +1,11 @@
+{
+ "name": "longtail-lowtide",
+ "private": true,
+ "scripts": {
+  "test": "node --test tests/*.test.mjs",
+  "validate": "node scripts/validation.mjs",
+  "evidence": "node scripts/evidence.mjs",
+  "serve": "python3 -m http.server 8734"
+ },
+ "type": "module"
+}

@@ -1,0 +1,18 @@
+{
+ "checkedAt": "2026-12-15T04:40:35.582349+00:00",
+ "geckoterminal": {
+  "status": 200,
+  "pools": 20,
+  "cors": null
+ },
+ "jupiter": {
+  "status": 200,
+  "outAmount": "3052695",
+  "cors": "*"
+ },
+ "solanaRpc": {
+  "status": 200,
+  "hasValue": true,
+  "cors": "backend_traffic"
+ }
+}
