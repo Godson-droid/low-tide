@@ -1,6 +1,6 @@
 name: Deploy Low Tide to GitHub Pages
 
-"on":
+on:
   push:
     branches: ["main"]
   workflow_dispatch:
@@ -25,9 +25,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Extract Low Tide source archive if present
         run: |
-          if [ -f longtail-lowtide.zip ]; then
+          archive=""
+          if [ -f longtail-lowtide-updated.zip ]; then
+            archive="longtail-lowtide-updated.zip"
+          elif [ -f longtail-lowtide.zip ]; then
+            archive="longtail-lowtide.zip"
+          fi
+          if [ -n "$archive" ]; then
             mkdir -p /tmp/lowtide-src
-            unzip -q longtail-lowtide.zip -d /tmp/lowtide-src
+            unzip -q "$archive" -d /tmp/lowtide-src
             rm -rf /tmp/lowtide-src/__MACOSX /tmp/lowtide-src/.git
             find /tmp/lowtide-src -maxdepth 3 -print | sort
             entries=$(find /tmp/lowtide-src -mindepth 1 -maxdepth 1 | wc -l)
@@ -41,12 +47,12 @@ jobs:
             cp -a "$src"/. ./
             rm -rf .github
             git checkout -- .github
-            rm -f longtail-lowtide.zip
+            rm -f "$archive"
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
             if ! git diff --cached --quiet; then
-              git commit -m "Add Low Tide source files"
+              git commit -m "Update Low Tide source files"
               git push
             fi
           fi
