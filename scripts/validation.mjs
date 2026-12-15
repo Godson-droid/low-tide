@@ -9,7 +9,7 @@ import { writeFileSync } from 'node:fs';
 import { allocateExit, estimateSingleExit } from '../src/exit-maths.mjs';
 import { analyseLadder } from '../src/quote-ladder.mjs';
 import { validationVerdict, liquidityBand, withinBand } from '../src/validation-stats.mjs';
-import { CoinGeckoClient, normalisePools } from '../src/coingecko.mjs';
+import { CoinGeckoClient, collectTokenPools } from '../src/coingecko.mjs';
 import { solanaRpc, USDC_MINT } from '../src/solana.mjs';
 
 const EXCLUDED = new Set([
@@ -75,19 +75,10 @@ async function discover() {
 }
 
 async function tokenPools(mint) {
-  const pools = [];
-  for (let page = 1; page <= 2; page++) {
-    const payload = hasKey
-      ? await client.tokenPools(mint, page)
-      : await gecko(`/networks/solana/tokens/${mint}/pools?page=${page}`);
-    const batch = normalisePools(payload).map(p => ({ ...p, priceUsd: p.baseTokenPriceUsd }));
-    pools.push(...batch);
-    if ((payload.data ?? []).length < 20) break;
-  }
-  const seen = new Set();
-  return pools.filter(p => p.reserveUsd > 100 && !seen.has(p.id) && seen.add(p.id));
+  return collectTokenPools(page => hasKey
+    ? client.tokenPools(mint, page)
+    : gecko(`/networks/solana/tokens/${mint}/pools?page=${page}`), mint);
 }
-
 const startedAt = new Date().toISOString();
 const discovered = await discover();
 console.log(`discovered ${discovered.length} candidate tokens, source: ${sourceLabel}`);

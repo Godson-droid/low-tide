@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { estimateSingleExit, maxPositionForCost, exitDays, candleStats, allocateExit, buildExitPlan, stressPool } from '../src/exit-maths.mjs';
-import { CoinGeckoClient, normalisePool, normalisePools, normaliseOhlcv } from '../src/coingecko.mjs';
+import { CoinGeckoClient, normalisePool, normalisePools, normaliseOhlcv, normaliseTokenInfo, collectTokenPools } from '../src/coingecko.mjs';
 
 const pools = [
   { id:'a', name:'A / SOL', reserveUsd:1200000, dailyVolumeUsd:700000, feeBps:25 },
@@ -123,4 +123,27 @@ test('sensitivity fee and reserve share move cost the right way', () => {
 test('volume sanity flags churn', () => {
   assert.equal(volumeSanity({ reserveUsd:1000, dailyVolumeUsd:5000 }).flag, 'churn risk');
   assert.equal(volumeSanity({ reserveUsd:1000, dailyVolumeUsd:500 }).flag, 'normal');
+});
+
+test('quote side pool price is the loaded token price, not the base token', () => {
+  const rec = { attributes:{ address:'p', name:'BEAT / TWO', reserve_in_usd:'5000', base_token_price_usd:'0.0006', quote_token_price_usd:'0.001', token_price_usd:'0.001' },
+    relationships:{ base_token:{ data:{ id:'solana_BEAT' } }, quote_token:{ data:{ id:'solana_TWO' } } } };
+  assert.equal(normalisePool(rec, 'TWO').priceUsd, 0.001);
+  const noTokenPrice = structuredClone(rec); delete noTokenPrice.attributes.token_price_usd;
+  assert.equal(normalisePool(noTokenPrice, 'TWO').priceUsd, 0.001);
+  assert.equal(normalisePool(noTokenPrice, 'BEAT').priceUsd, 0.0006);
+});
+test('pool pagination walks past page two and dedupes', async () => {
+  const pages = [1,2,3].map(page => ({ data: Array.from({ length: page < 3 ? 20 : 5 }, (_, i) => ({
+    attributes:{ address:'p' + ((page - 1) * 20 + i), reserve_in_usd:'500', volume_usd:{ h24:'10' } } })) }));
+  pages[2].data.push(pages[0].data[0]);
+  const pools = await collectTokenPools(async page => pages[page - 1], 'TWO');
+  assert.equal(pools.length, 45);
+});
+test('token info holder distribution normalises to shares', () => {
+  const info = normaliseTokenInfo({ data:{ attributes:{ address:'TWO', symbol:'TWO', decimals:6,
+    holders:{ count:10166, distribution_percentage:{ top_10:'17.5931', '11_20':'8.7099', rest:'62.2063' }, last_updated:'2026-12-15T09:18:13Z' },
+    mint_authority:'no', freeze_authority:'no' } } });
+  assert.ok(Math.abs(info.holders.top10Share - 0.175931) < 1e-9);
+  assert.equal(info.holders.flag, 'spread'); assert.equal(info.holderCount, 10166);
 });

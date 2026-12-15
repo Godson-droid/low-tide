@@ -72,11 +72,12 @@ export async function mintChecks(mint, opts = {}) {
   const account = await solanaRpc('getAccountInfo', [mint, { encoding: 'base64' }], opts);
   const supply = await solanaRpc('getTokenSupply', [mint], opts);
   let largest = null, lastError = null;
-  for (let attempt = 0; attempt < 4 && !largest; attempt++) {
+  const holderAttempts = opts.skipHolders ? 0 : (opts.holderAttempts ?? 4);
+  for (let attempt = 0; attempt < holderAttempts && !largest; attempt++) {
     try { largest = await solanaRpc('getTokenLargestAccounts', [mint], opts); }
     catch (error) { lastError = error; await sleep(2000 * (attempt + 1)); }
   }
-  const holderError = largest ? null : lastError.message;
+  const holderError = largest ? null : (opts.skipHolders ? 'skipped, CoinGecko token info is primary' : lastError?.message ?? null);
   if (!account?.value) throw new Error('mint account not found');
   const parsed = parseMintAccount(account.value.data[0]);
   return {

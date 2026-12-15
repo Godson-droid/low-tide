@@ -1,6 +1,7 @@
 import { buildExitPlan, allocateExit, estimateSingleExit, exitSchedule, sensitivity, volumeSanity } from '../src/exit-maths.mjs';
 import { analyseLadder, ladderSchedule, LADDER_CHUNKS } from '../src/quote-ladder.mjs';
 import { mintChecks, walletBalances, isSolanaAddress, USDC_MINT } from '../src/solana.mjs';
+import { collectTokenPools, normaliseTokenInfo } from '../src/coingecko.mjs';
 
 const PRESETS = {
   TWO: '7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump',
@@ -10,6 +11,7 @@ const PRESETS = {
 };
 const $ = id => document.getElementById(id);
 const money = v => v == null || !Number.isFinite(v) ? '—' : '$' + Math.round(v).toLocaleString('en-US');
+const moneySigned = v => v == null || !Number.isFinite(v) ? '—' : (v < 0 ? '−$' + Math.round(-v).toLocaleString('en-US') : money(v));
 const bps = v => v == null || !Number.isFinite(v) ? '—' : Math.round(v).toLocaleString('en-US') + ' bps';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 let pools = [], symbol = 'TWO', snapshot = null, evidenceRun = null, tokenPriceUsd = null, tokenDecimals = 6, lastLadder = null, lastPlan = null;
@@ -30,26 +32,17 @@ async function loadEvidenceRun() {
 }
 
 async function fetchPools(mint) {
-  const found = [];
-  for (let page = 1; page <= 2; page++) {
+  return collectTokenPools(async page => {
     const r = await fetch(`https://api.geckoterminal.com/api/v2/networks/solana/tokens/${mint}/pools?page=${page}`, { headers: { accept: 'application/json' } });
     if (!r.ok) throw new Error('CoinGecko GeckoTerminal HTTP ' + r.status);
-    const payload = await r.json();
-    for (const p of payload.data || []) {
-      const a = p.attributes;
-      found.push({
-        id: a.address, name: a.name, reserveUsd: Number(a.reserve_in_usd),
-        dailyVolumeUsd: Number(a.volume_usd?.h24 || 0),
-        priceChange24h: Number(a.price_change_percentage?.h24 || 0),
-        priceUsd: Number(a.base_token_price_usd), feeBps: 25,
-      });
-    }
-    if ((payload.data || []).length < 20) break;
-  }
-  const seen = new Set();
-  return found.filter(p => p.reserveUsd > 100 && !seen.has(p.id) && seen.add(p.id));
+    return r.json();
+  }, mint);
 }
-
+async function fetchTokenInfo(mint) {
+  const r = await fetch(`https://api.geckoterminal.com/api/v2/networks/solana/tokens/${mint}/info`, { headers: { accept: 'application/json' } });
+  if (!r.ok) throw new Error('CoinGecko token info HTTP ' + r.status);
+  return normaliseTokenInfo(await r.json());
+}
 async function loadPools() {
   const mint = $('mint').value.trim();
   $('liveNote').textContent = 'Fetching live Solana pools from CoinGecko data…';
@@ -57,9 +50,9 @@ async function loadPools() {
     pools = await fetchPools(mint);
     if (!pools.length) throw new Error('no pools above dust floor');
     const deepest = [...pools].sort((a, b) => b.reserveUsd - a.reserveUsd)[0];
-    tokenPriceUsd = deepest.priceUsd;
+    tokenPriceUsd = deepest.priceUsd ?? deepest.tokenPriceUsd;
     $('srcNote').textContent = 'live pools · ' + new Date().toLocaleTimeString();
-    $('liveNote').textContent = `Live: ${pools.length} ${symbol} pools from CoinGecko GeckoTerminal API just now, every pool above the 100 dollar dust floor. Fee assumed 25 bps where the pool does not report one.`;
+    $('liveNote').textContent = `Live: ${pools.length} ${symbol} pools from CoinGecko GeckoTerminal API just now, every pool the API returns above the 100 dollar dust floor, all pages. Fee assumed 25 bps where the pool does not report one.`;
   } catch (e) {
     const snap = await loadSnapshot().catch(() => null);
     const entry = snap?.tokens?.[symbol];
@@ -124,7 +117,7 @@ async function runLadder(positionUsd, days, participationRate) {
   if (!(tokenPriceUsd > 0)) { $('ladderNote').textContent = 'No token price, ladder unavailable.'; return; }
   $('ladderRows').innerHTML = '<tr><td colspan="6">Quoting Jupiter ladder…</td></tr>';
   try {
-    const checks = await mintChecks(mint).catch(() => null);
+    const checks = await mintChecks(mint, { skipHolders: true }).catch(() => null);
     if (checks) tokenDecimals = checks.decimals;
     const rows = [];
     for (const chunks of LADDER_CHUNKS) {
@@ -140,16 +133,16 @@ async function runLadder(positionUsd, days, participationRate) {
     if (seq !== ladderSeq) return;
     const ladder = analyseLadder({ positionUsd, rows });
     lastLadder = ladder;
-    countUp($('saving'), Math.max(0, ladder.best.savingUsdVsSingle), money);
+    countUp($('saving'), ladder.best.savingUsdVsSingle, moneySigned);
     $('singleCost').textContent = `${money(ladder.single.costUsd)} · ${bps(ladder.single.costBps)}`;
     $('ladderRows').innerHTML = ladder.splits.map(s => `<tr${s.chunks === ladder.best.chunks ? ' class="bestRow"' : ''}>
       <td>${s.chunks === 1 ? 'Single trade now' : s.chunks + ' chunks spaced out'}</td><td>${money(s.chunkUsd)}</td>
-      <td>${money(s.totalOutUsd)}</td><td>${money(s.costUsd)} · ${bps(s.costBps)}</td>
-      <td>${s.chunks === 1 ? 'baseline' : money(s.savingUsdVsSingle) + ' · ' + bps(s.savingBpsVsSingle)}</td>
+      <td>${money(s.totalOutUsd)}</td><td>${moneySigned(s.costUsd)} · ${bps(s.costBps)}</td>
+      <td>${s.chunks === 1 ? 'baseline' : moneySigned(s.savingUsdVsSingle) + ' · ' + bps(s.savingBpsVsSingle)}</td>
       <td>${esc(s.routeLabels.join(', ') || 'aggregated')}</td></tr>`).join('');
     const totalDailyVolumeUsd = pools.reduce((sum, p) => sum + (p.dailyVolumeUsd || 0), 0);
     const schedule = ladderSchedule({ ladder, days, totalDailyVolumeUsd, participationRate });
-    $('ladderNote').textContent = `Best measured shape: ${ladder.best.chunks} chunks, saving ${money(ladder.best.savingUsdVsSingle)} against one trade now. ` +
+    $('ladderNote').textContent = `Best measured shape: ${ladder.best.chunks} chunks, saving ${moneySigned(ladder.best.savingUsdVsSingle)} against one trade now. ` +
       `Spread over ${days} days that is ${schedule.perDay.map(d => 'day ' + d.day + ' ' + money(d.usd)).join(', ')}. ` +
       `Volume check: ${schedule.verdict.toLowerCase()} at ${Math.round(participationRate * 100)}% of measured daily volume ${money(totalDailyVolumeUsd)}. ` +
       'Split proceeds assume the chunk quote refreshes between chunks.';
@@ -159,12 +152,12 @@ async function runLadder(positionUsd, days, participationRate) {
     const run = evidence?.runs?.[symbol];
     if (run?.ladder?.splits) {
       const ladder = run.ladder; lastLadder = ladder;
-      countUp($('saving'), Math.max(0, ladder.best.savingUsdVsSingle), money);
+      countUp($('saving'), ladder.best.savingUsdVsSingle, moneySigned);
       $('singleCost').textContent = `${money(ladder.single.costUsd)} · ${bps(ladder.single.costBps)}`;
       $('ladderRows').innerHTML = ladder.splits.map(s => `<tr${s.chunks === ladder.best.chunks ? ' class="bestRow"' : ''}>
         <td>${s.chunks === 1 ? 'Single trade now' : s.chunks + ' chunks spaced out'}</td><td>${money(s.chunkUsd)}</td>
-        <td>${money(s.totalOutUsd)}</td><td>${money(s.costUsd)} · ${bps(s.costBps)}</td>
-        <td>${s.chunks === 1 ? 'baseline' : money(s.savingUsdVsSingle) + ' · ' + bps(s.savingBpsVsSingle)}</td>
+        <td>${money(s.totalOutUsd)}</td><td>${moneySigned(s.costUsd)} · ${bps(s.costBps)}</td>
+        <td>${s.chunks === 1 ? 'baseline' : moneySigned(s.savingUsdVsSingle) + ' · ' + bps(s.savingBpsVsSingle)}</td>
         <td>${esc(s.routeLabels.join(', ') || 'aggregated')}</td></tr>`).join('');
       $('ladderNote').textContent = `Live Jupiter fetch unavailable here, showing labelled evidence ladder for ${symbol} at ${money(run.positionUsd)} fetched ${evidence.fetchedAt.slice(0, 10)} (${evidence.source}). Refresh in a normal browser for live quotes at your slider position. Split proceeds assume the chunk quote refreshes between chunks.`;
       return;
@@ -180,26 +173,30 @@ let checksSeq = 0;
 async function runChecks(mint) {
   const seq = ++checksSeq;
   if (!isSolanaAddress(mint)) { $('checksOut').textContent = 'Mint address invalid, checks skipped.'; return; }
-  try {
-    const c = await mintChecks(mint);
-    if (seq !== checksSeq) return;
-    tokenDecimals = c.decimals;
-    $('checksOut').textContent = `Solana RPC checks: mint authority ${c.mintAuthorityPresent ? 'PRESENT, supply can grow' : 'renounced'}, ` +
-      `freeze authority ${c.freezeAuthorityPresent ? 'PRESENT, balances can be frozen' : 'none'}, decimals ${c.decimals}, ` +
-      (c.holders ? `top 10 holders ${(c.holders.top10Share * 100).toFixed(1)}% of supply (${c.holders.flag}).`
-        : 'holder concentration unavailable, public RPC rate limited that call.');
-  } catch (e) {
-    if (seq !== checksSeq) return;
-    const evidence = await loadEvidenceRun();
-    const c = evidence?.runs?.[symbol]?.checks;
-    if (c && !c.error) {
-      $('checksOut').textContent = `Solana RPC checks, evidence snapshot ${evidence.fetchedAt.slice(0, 10)}: mint authority ${c.mintAuthorityPresent ? 'PRESENT, supply can grow' : 'renounced'}, freeze authority ${c.freezeAuthorityPresent ? 'PRESENT, balances can be frozen' : 'none'}, decimals ${c.decimals}, top 10 holders ${(c.holders.top10Share * 100).toFixed(1)}% of supply (${c.holders.flag}).`;
-    } else {
-      $('checksOut').textContent = `Mint, freeze and holder checks unavailable (${e.message}).`;
-    }
+  const info = await fetchTokenInfo(mint).catch(() => null);
+  const rpc = await mintChecks(mint, { skipHolders: Boolean(info?.holders), holderAttempts: 1 }).catch(e => ({ error: e.message }));
+  if (seq !== checksSeq) return;
+  const holders = info?.holders ?? rpc.holders ?? null;
+  const holderText = holders
+    ? `top 10 holders ${(holders.top10Share * 100).toFixed(1)}% of supply (${holders.flag}, ${info?.holders ? 'CoinGecko token info' : 'Solana RPC'}${info?.holderCount ? `, ${info.holderCount.toLocaleString('en-US')} holders` : ''}).`
+    : 'holder concentration unavailable from CoinGecko token info and Solana RPC right now.';
+  if (!rpc.error) {
+    tokenDecimals = rpc.decimals;
+    $('checksOut').textContent = `Checks: mint authority ${rpc.mintAuthorityPresent ? 'PRESENT, supply can grow' : 'renounced'} and freeze authority ${rpc.freezeAuthorityPresent ? 'PRESENT, balances can be frozen' : 'none'} by Solana RPC, decimals ${rpc.decimals}, ` + holderText;
+    return;
+  }
+  const evidence = await loadEvidenceRun();
+  const c = evidence?.runs?.[symbol]?.checks;
+  const evHolders = evidence?.runs?.[symbol]?.holderInfo?.holders ?? c?.holders ?? null;
+  if (c && !c.error) {
+    $('checksOut').textContent = `Checks, evidence snapshot ${evidence.fetchedAt.slice(0, 10)}: mint authority ${c.mintAuthorityPresent ? 'PRESENT, supply can grow' : 'renounced'}, freeze authority ${c.freezeAuthorityPresent ? 'PRESENT, balances can be frozen' : 'none'}, decimals ${c.decimals}, ` +
+      (evHolders ? `top 10 holders ${(evHolders.top10Share * 100).toFixed(1)}% of supply (${evHolders.flag}, CoinGecko token info).` : holderText);
+  } else if (info) {
+    $('checksOut').textContent = `CoinGecko token info checks: mint authority ${info.mintAuthority}, freeze authority ${info.freezeAuthority}, decimals ${info.decimals}, ` + holderText;
+  } else {
+    $('checksOut').textContent = `Mint, freeze and holder checks unavailable (${rpc.error}).`;
   }
 }
-
 function drawCurve(positionUsd, days, participationRate) {
   const c = $('curve'), ctx = c.getContext('2d'), W = c.width, H = c.height, pad = 56;
   ctx.clearRect(0, 0, W, H);
@@ -240,7 +237,7 @@ async function loadValidation() {
     $('validationOut').textContent = `Preregistered run ${v.startedAt.slice(0, 10)}: ${v.positions} long tail positions across ${v.tokensCompleted} tokens graded against live Jupiter quotes. ` +
       `Model median absolute error ${Math.round(m.medianAbsErrorBps)} bps, within band ${Math.round(m.withinBandShare * 100)} percent. ` +
       `Naive flat 25 bps median error ${Math.round(n.medianAbsErrorBps)} bps, within band ${Math.round(n.withinBandShare * 100)} percent. ` +
-      `Verdict ${v.verdict.verdict}. Failures and worst errors published in docs/validation-results.md. Source: ${v.sourceLabel}.`;
+      `Verdict ${v.verdict.verdict}. Honest secondary baseline: deepest pool alone scored better, median error ${Math.round(v.verdict.deepest.medianAbsErrorBps)} bps and within band ${Math.round(v.verdict.deepest.withinBandShare * 100)} percent, so the routed model is a volume capped planning bound and the measured ladder is the headline. Failures and worst errors published in docs/validation-results.md. Source: ${v.sourceLabel}.`;
   } catch {
     $('validationOut').textContent = 'Validation summary unavailable in this view; see docs/validation-results.md in the repo.';
   }
@@ -253,8 +250,8 @@ $('walletLoad').onclick = async () => {
   try {
     const balances = (await walletBalances(wallet)).slice(0, 12);
     if (!balances.length) { $('walletOut').textContent = 'No token balances found for that wallet.'; return; }
-    $('walletOut').innerHTML = balances.map((b, i) =>
-      `<div class="allocHead"><span>${esc(b.mint.slice(0, 4))}…${esc(b.mint.slice(-4))}</span><span>${b.uiAmount.toLocaleString('en-US', { maximumFractionDigits: 4 })} tokens</span><button data-wallet="${i}">Plan exit</button></div>`).join('');
+    $('walletOut').innerHTML = '<p class="note">Balances sorted by token units, not dollar value. Loading a balance prices it from CoinGecko pool data and sizes the planner.</p>' + balances.map((b, i) =>
+      `<div class="allocHead"><span>${esc(b.mint.slice(0, 4))}…${esc(b.mint.slice(-4))}</span><span>${b.uiAmount.toLocaleString('en-US', { maximumFractionDigits: 4 })} token units, unpriced until loaded</span><button data-wallet="${i}">Plan exit</button></div>`).join('');
     document.querySelectorAll('[data-wallet]').forEach(btn => btn.onclick = () => {
       const b = balances[Number(btn.dataset.wallet)];
       symbol = b.mint.slice(0, 4) + '…';

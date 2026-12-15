@@ -201,7 +201,25 @@
      "share": 0.005,
      "costBps": 686.5137900574318
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "name": "TwoStrangers",
+    "symbol": "TWO",
+    "decimals": 6,
+    "holderCount": 10200,
+    "holders": {
+     "top10Share": 0.175118,
+     "top20Share": 0.262217,
+     "restShare": 0.622843,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:28:23Z",
+     "flag": "spread"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 89.0909090909091
+   }
   },
   "Punch": {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -395,7 +413,25 @@
      "share": 0.005,
      "costBps": 1439.0982730317364
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "name": "\u30d1\u30f3\u30c1",
+    "symbol": "Punch",
+    "decimals": 6,
+    "holderCount": 31139,
+    "holders": {
+     "top10Share": 0.203694,
+     "top20Share": 0.280763,
+     "restShare": 0.609595,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:30:32Z",
+     "flag": "spread"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 91.68831168831169
+   }
   },
   "snowball": {
    "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
@@ -575,7 +611,25 @@
      "share": 0.005,
      "costBps": 974.536264574787
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+    "name": "snowball",
+    "symbol": "snowball",
+    "decimals": 6,
+    "holderCount": 8683,
+    "holders": {
+     "top10Share": 0.559987,
+     "top20Share": 0.652327,
+     "restShare": 0.25424199999999997,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:30:09Z",
+     "flag": "concentrated"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 42.81714285714286
+   }
   },
   "ETCHY": {
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -856,7 +910,27 @@
      "share": 0.005,
      "costBps": 708.1032827307225
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+    "name": "Etchy",
+    "symbol": "ETCHY",
+    "decimals": 6,
+    "holderCount": 6328,
+    "holders": {
+     "top10Share": 0.442694,
+     "top20Share": 0.550546,
+     "restShare": 0.322943,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:29:02Z",
+     "flag": "watch"
+    },
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "gtScore": 45.054480519480514
+   }
   }
- }
+ },
+ "holderInfoFetchedAt": "2026-12-15T09:31:12.381607Z",
+ "holderInfoSource": "keyless CoinGecko GeckoTerminal token info, no Demo key run"
 }

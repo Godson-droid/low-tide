@@ -1,13 +1,21 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Low Tide — measured exit cost for long tail Solana positions</title>
+<meta name="description" content="Live Jupiter quote ladder, multi pool multi day exit plan under volume caps, CoinGecko pool and holder data, Solana wallet and authority checks. Paper planning only.">
+<meta property="og:title" content="Low Tide — measured exit cost for long tail Solana positions">
+<meta property="og:description" content="Measured first: one trade now against split exits, graded on 100 long tail positions with failures published.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://godson-droid.github.io/low-tide/">
+<meta property="og:image" content="https://godson-droid.github.io/low-tide/web/shots/desktop.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%230e7d8c'/%3E%3Cpath d='M8 58q21-18 42 0t42 0v34H8z' fill='%2339d0c4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css"></head>
 <body>
 <aside class="side">
   <div class="brand"><span class="mark">◐</span> Low Tide</div>
   <p class="tag">When the pool is too shallow for your position, leave with the tide: measured Jupiter quote ladder first, multi pool multi day plan second, model labelled as model.</p>
   <nav><a class="on" href="#ladder">Quote ladder</a><a href="#plan">Exit plan</a><a href="#wallet">Wallet</a><a href="#pools">Pools</a><a href="#method">Method</a></nav>
-  <div class="sidefoot">Pool data by CoinGecko API<br>Quotes by Jupiter · Checks by Solana RPC<br><span id="srcNote">loading live pools…</span></div>
+  <div class="sidefoot">Pool and holder data by CoinGecko API<br>Quotes by Jupiter · Authority checks by Solana RPC<br><span id="srcNote">loading live pools…</span></div>
 </aside>
 <main>
   <header class="hero">
@@ -17,7 +25,7 @@
       <h1 id="verdict">Reading the water…</h1>
       <div class="heroNums">
         <div><label>Single trade now, Jupiter measured</label><strong id="singleCost">—</strong></div>
-        <div><label>Best split saving, measured ladder</label><strong id="saving">—</strong></div>
+        <div><label>Best split saving, signed, measured ladder</label><strong id="saving">—</strong></div>
         <div><label>Routed model cost, estimate</label><strong id="cost">—</strong></div>
         <div><label>Allocated in window</label><strong id="allocPct">—</strong></div>
       </div>
@@ -28,7 +36,7 @@
   <section class="grid" id="plan">
     <div class="panel controls">
       <h2>Your position</h2>
-      <p class="sub">Long tail presets, or paste any Solana mint. Every pool above a 100 dollar dust floor is used, no top eight slice.</p>
+      <p class="sub">Long tail presets, or paste any Solana mint. Every pool the API returns above a 100 dollar dust floor is used, all pages, no top slice.</p>
       <div class="tokens" id="tokens"></div>
       <label class="fld">Token mint (Solana)<input id="mint" spellcheck="false"></label>
       <label class="fld">Position to exit <output id="posOut"></output>
@@ -65,7 +73,7 @@
 
   <section class="panel" id="wallet">
     <h2>Treasury wallet exit plan</h2>
-    <p class="sub">Paste a Solana wallet. Balances are read by RPC, priced from CoinGecko pool data where a pool exists, and clicking a balance loads it into the planner. Read only, nothing is signed.</p>
+    <p class="sub">Paste a Solana wallet. Balances are read by RPC and listed in token units, unpriced until loaded. Clicking a balance prices it from CoinGecko pool data and loads it into the planner. Read only, nothing is signed.</p>
     <label class="fld">Wallet address<input id="walletInput" spellcheck="false" placeholder="Solana wallet address"></label>
     <button id="walletLoad">Load wallet balances</button>
     <div id="walletOut" class="note">No wallet loaded.</div>
@@ -85,10 +93,10 @@
     <h2>Method, with the assumptions on the table</h2>
     <div class="cols">
       <p><strong>Measured first.</strong> The headline is a live Jupiter quote ladder at 1, 2, 4, 8 and 16 chunks. Jupiter already aggregates pools instantly, so the honest baseline is one trade now, not one pool alone. Deepest pool saving is demoted to the model curve.</p>
-      <p><strong>Model second, labelled.</strong> Marginal routing splits the position into 200 chunks across every pool under volume caps. Constant product estimate, quote side half the reserve, 25 bps fee unless reported. Concentrated liquidity differs, so the model was graded against live Jupiter quotes on 100 long tail positions with a naive baseline and published failures.</p>
-      <p><strong>Risk checks.</strong> Mint authority, freeze authority and top holder concentration are read from Solana RPC for the loaded token. Stress halves reserves and volume, then reroutes. If the exit cannot complete inside your window, Low Tide says so instead of inventing liquidity.</p>
+      <p><strong>Model second, labelled.</strong> Marginal routing splits the position into 200 chunks across every pool under volume caps. Constant product estimate, quote side half the reserve, 25 bps fee unless reported. Concentrated liquidity differs, so the model was graded against live Jupiter quotes on 100 long tail positions with a naive baseline and published failures. Deepest pool alone scored better in that run, 119 bps median error and 80 percent within band against routed 225 bps and 46 percent, which is exactly why the ladder headlines and the model only bounds the plan.</p>
+      <p><strong>Risk checks.</strong> Mint authority and freeze authority are read from Solana RPC, top holder concentration from CoinGecko token info with RPC as cross check, for the loaded token. Stress halves reserves and volume, then reroutes. If the exit cannot complete inside your window, Low Tide says so instead of inventing liquidity.</p>
     </div>
-    <p class="note">Built on Viola UI fintech patterns, free licence, patterns only. Pool data by CoinGecko API (GeckoTerminal public endpoint in browser, Demo or Pro key supported in the repo client, key never in browser). Planning only.</p>
+    <p class="note">Built on Viola UI fintech patterns, free licence, patterns only. Pool and holder data by CoinGecko API (GeckoTerminal public endpoint in browser, Demo or Pro key supported in the repo client, key never in browser). MIT licence. Planning only.</p>
   </section>
 </main>
 <script type="module" src="app.js"></script>

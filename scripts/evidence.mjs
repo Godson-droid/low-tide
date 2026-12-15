@@ -6,7 +6,7 @@
 import { writeFileSync } from 'node:fs';
 import { buildExitPlan } from '../src/exit-maths.mjs';
 import { analyseLadder, LADDER_CHUNKS } from '../src/quote-ladder.mjs';
-import { CoinGeckoClient, normalisePools } from '../src/coingecko.mjs';
+import { CoinGeckoClient, collectTokenPools, normaliseTokenInfo } from '../src/coingecko.mjs';
 import { solanaRpc, USDC_MINT, mintChecks } from '../src/solana.mjs';
 
 const PRESETS = {
@@ -24,8 +24,8 @@ const source = hasKey
 
 async function geckoPools(mint, page, attempt = 0) {
   await sleep(6500);
-  const r = await fetch(`https://api.geckoterminal.com/api/v2/networks/solana/tokens/${mint}/pools?page=${page}`, { headers: { accept: 'application/json' } });
-  if (r.status === 429 && attempt < 4) { await sleep(30000 * (attempt + 1)); return geckoPools(mint, page, attempt + 1); }
+  const r = await fetch(`https://api.geckoterminal.com/api/v2/networks/solana/tokens/${mint}/pools?page=${page}`, { headers: { accept: 'application/json', 'user-agent': 'LowTide/1.0 evidence refresh' } });
+  if ((r.status === 429 || r.status === 401) && attempt < 4) { await sleep(30000 * (attempt + 1)); return geckoPools(mint, page, attempt + 1); }
   if (!r.ok) throw new Error(`GeckoTerminal ${r.status}`);
   return r.json();
 }
@@ -39,17 +39,12 @@ async function jupiterQuote(mint, amountRaw) {
 const snapshot = { fetchedAt: new Date().toISOString(), source, tokens: {} };
 const runs = {};
 for (const [symbol, mint] of Object.entries(PRESETS)) {
-  const pools = [];
-  for (let page = 1; page <= 2; page++) {
-    const payload = hasKey ? await client.tokenPools(mint, page) : await geckoPools(mint, page);
-    pools.push(...normalisePools(payload).map(p => ({ ...p, priceUsd: p.baseTokenPriceUsd })));
-    if ((payload.data ?? []).length < 20) break;
-  }
-  const seen = new Set();
-  const clean = pools.filter(p => p.reserveUsd > 100 && !seen.has(p.id) && seen.add(p.id));
+  const clean = await collectTokenPools(page => hasKey ? client.tokenPools(mint, page) : geckoPools(mint, page), mint);
   const deepest = [...clean].sort((a, b) => b.reserveUsd - a.reserveUsd)[0];
-  const checks = await mintChecks(mint).catch(error => ({ error: error.message }));
-  snapshot.tokens[symbol] = { mint, priceUsd: deepest.priceUsd, decimals: checks.decimals ?? 6, pools: clean };
+  const holderInfo = await (hasKey ? client.tokenInfo(mint) : (async () => { await sleep(6500); const r = await fetch(`https://api.geckoterminal.com/api/v2/networks/solana/tokens/${mint}/info`, { headers: { accept: 'application/json', 'user-agent': 'LowTide/1.0 evidence refresh' } }); if (!r.ok) throw new Error('token info ' + r.status); return r.json(); })())
+    .then(normaliseTokenInfo).catch(error => ({ error: error.message }));
+  const checks = await mintChecks(mint, { skipHolders: Boolean(holderInfo.holders), holderAttempts: 1 }).catch(error => ({ error: error.message }));
+  snapshot.tokens[symbol] = { mint, priceUsd: deepest.priceUsd, decimals: checks.decimals ?? holderInfo.decimals ?? 6, holderInfo, pools: clean };
   const totalReserveUsd = clean.reduce((s, p) => s + p.reserveUsd, 0);
   const positionUsd = Math.min(25000, Math.max(1000, Math.round(totalReserveUsd * 0.02 / 250) * 250));
   const plan = buildExitPlan({ positionUsd, pools: clean, days: 3, participationRate: 0.1 });
@@ -65,7 +60,7 @@ for (const [symbol, mint] of Object.entries(PRESETS)) {
     ladder = analyseLadder({ positionUsd, rows });
   } catch (error) { ladder = { error: error.message }; }
   runs[symbol] = {
-    mint, pools: clean.length, totalReserveUsd, positionUsd, checks,
+    mint, pools: clean.length, totalReserveUsd, positionUsd, checks, holderInfo,
     verdict: plan.verdict, complete: plan.base.complete, allocatedUsd: plan.base.allocatedUsd,
     unallocatedUsd: plan.base.unallocatedUsd, routedModelCostBps: plan.base.costBpsOnAllocated,
     stressedComplete: plan.stressed.complete, stressedModelCostBps: plan.stressed.costBpsOnAllocated,

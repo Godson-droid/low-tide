@@ -210,7 +210,7 @@
      "name": "twocats / TWO",
      "reserveUsd": 34861.8301,
      "dailyVolumeUsd": 56.3107435934,
-     "baseTokenPriceUsd": 0.00004572474564,
+     "baseTokenPriceUsd": 4.572474564e-05,
      "quoteTokenPriceUsd": 0.0026663721861842874,
      "marketCapUsd": 2556912.89607056,
      "fdvUsd": 2556905.11550474,
@@ -225,7 +225,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004572474564
+     "priceUsd": 4.572474564e-05
     },
     {
      "id": "3JcK7aSD4Bx23LQLcLWJcmNtSWsy6CVDsLdr6DUhqagD",
@@ -276,7 +276,7 @@
      "name": "$Talk / TWO",
      "reserveUsd": 17864.8386,
      "dailyVolumeUsd": 5.8623745337,
-     "baseTokenPriceUsd": 0.00002325504611,
+     "baseTokenPriceUsd": 2.325504611e-05,
      "quoteTokenPriceUsd": 0.003403889279394788,
      "marketCapUsd": 3264153.60930386,
      "fdvUsd": 3264143.67663777,
@@ -291,7 +291,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00002325504611
+     "priceUsd": 2.325504611e-05
     },
     {
      "id": "4aeFUnZnfUcf8SodZK8JLnB21isaB6qhhpCefHrEdjJB",
@@ -320,7 +320,7 @@
      "name": "$SF / TWO",
      "reserveUsd": 6793.3865,
      "dailyVolumeUsd": 3.0089459799,
-     "baseTokenPriceUsd": 0.000008839115406,
+     "baseTokenPriceUsd": 8.839115406e-06,
      "quoteTokenPriceUsd": 0.0034324080002780893,
      "marketCapUsd": 3291501.58629813,
      "fdvUsd": 3291491.57041344,
@@ -335,14 +335,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000008839115406
+     "priceUsd": 8.839115406e-06
     },
     {
      "id": "5fx2mG7zjCNxN1srt5SoA8ZxVAokQs1Y1s5Wr3izZdS",
      "name": "BUILD / TWO",
      "reserveUsd": 2355.0489,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000003044656058,
+     "baseTokenPriceUsd": 3.044656058e-06,
      "quoteTokenPriceUsd": 0.0024323152161665625,
      "marketCapUsd": 2332464.37828507,
      "fdvUsd": 2332457.28070554,
@@ -357,14 +357,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000003044656058
+     "priceUsd": 3.044656058e-06
     },
     {
      "id": "AQbme1kMsdL4gz1YPD5kW9iMWVb1ixgVhtQKjFhiJ8d7",
      "name": "FIVE / TWO",
      "reserveUsd": 2133.1467,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000002819921565,
+     "baseTokenPriceUsd": 2.819921565e-06,
      "quoteTokenPriceUsd": 0.0012421951171426675,
      "marketCapUsd": 1191200.81244293,
      "fdvUsd": 1191197.18767482,
@@ -379,14 +379,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002819921565
+     "priceUsd": 2.819921565e-06
     },
     {
      "id": "73TKvpw2JDANpuCdwMbwQACnvwsV4QzxVkMCqomnjRKm",
      "name": "DUVALS / TWO",
      "reserveUsd": 1591.6668,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000002180380972,
+     "baseTokenPriceUsd": 2.180380972e-06,
      "quoteTokenPriceUsd": 0.000274171087,
      "marketCapUsd": 262915.879378113,
      "fdvUsd": 262915.079337444,
@@ -401,14 +401,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002180380972
+     "priceUsd": 2.180380972e-06
     },
     {
      "id": "48XXT8A9veWcKzkbDAW3Uh16ETTUxwTqTTEFATBnkSxg",
      "name": "SINU / TWO",
      "reserveUsd": 1343.5132,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001755993932,
+     "baseTokenPriceUsd": 1.755993932e-06,
      "quoteTokenPriceUsd": 0.002181807581,
      "marketCapUsd": 2092240.52422584,
      "fdvUsd": 2092234.15763622,
@@ -423,14 +423,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001755993932
+     "priceUsd": 1.755993932e-06
     },
     {
      "id": "2ArQQQmzhTfS4vQM4pnXxie7ZiNuF1ezCVeTUfao3pLb",
      "name": "twoclicks / TWO",
      "reserveUsd": 1297.9448,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001828429983,
+     "baseTokenPriceUsd": 1.828429983e-06,
      "quoteTokenPriceUsd": 0.002497271797,
      "marketCapUsd": 2394754.37668748,
      "fdvUsd": 2394747.08956242,
@@ -445,14 +445,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001828429983
+     "priceUsd": 1.828429983e-06
     },
     {
      "id": "5maEavTtAq4JcqaWpNVvJWMp5x7XuCAHJ374ps4P1mqT",
      "name": "TwoRetard / TWO",
      "reserveUsd": 1281.8925,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001659616951,
+     "baseTokenPriceUsd": 1.659616951e-06,
      "quoteTokenPriceUsd": 0.002556937633,
      "marketCapUsd": 2451970.8246814,
      "fdvUsd": 2451963.36344937,
@@ -467,14 +467,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001659616951
+     "priceUsd": 1.659616951e-06
     },
     {
      "id": "CcQMUhBNHeYBpz71nRYBxTx86XmpG15ksEaTUSriGS8e",
      "name": "Games / TWO",
      "reserveUsd": 1204.514,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00000155861663,
+     "baseTokenPriceUsd": 1.55861663e-06,
      "quoteTokenPriceUsd": 0.0013918465414181718,
      "marketCapUsd": 1334708.78129591,
      "fdvUsd": 1334704.71983979,
@@ -489,14 +489,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000155861663
+     "priceUsd": 1.55861663e-06
     },
     {
      "id": "2fDLYs8wXT4eZuiwZ6srZpWWCiWx5dHR1TF8pA6epq3V",
      "name": "TwoRetard / TWO",
      "reserveUsd": 1240.5661,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001608435381,
+     "baseTokenPriceUsd": 1.608435381e-06,
      "quoteTokenPriceUsd": 0.002533195307,
      "marketCapUsd": 2429203.16311987,
      "fdvUsd": 2429195.77116877,
@@ -511,14 +511,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001608435381
+     "priceUsd": 1.608435381e-06
     },
     {
      "id": "HLVWZ8DMdYawUpqbDiL2GaMMYJd17Zk9Gd4bniVZDugt",
      "name": "twoclicks / TWO",
      "reserveUsd": 1212.9779,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001553381449,
+     "baseTokenPriceUsd": 1.553381449e-06,
      "quoteTokenPriceUsd": 0.001540786633,
      "marketCapUsd": 1477534.61891931,
      "fdvUsd": 1477530.12285087,
@@ -533,14 +533,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001553381449
+     "priceUsd": 1.553381449e-06
     },
     {
      "id": "A1NZt25DkZLMDk2JtW8mne3YLm2tQpwaqGShkokrxDuB",
      "name": "BABYTWO / TWO",
      "reserveUsd": 1205.0667,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001574862992,
+     "baseTokenPriceUsd": 1.574862992e-06,
      "quoteTokenPriceUsd": 0.002282242313,
      "marketCapUsd": 2188552.23299433,
      "fdvUsd": 2188545.5733327,
@@ -555,14 +555,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001574862992
+     "priceUsd": 1.574862992e-06
     },
     {
      "id": "zsuXfW5PrhKUH71FDEispWQD3Tep3sDC1fg7W2yHCSv",
      "name": "UNSDOT / TWO",
      "reserveUsd": 1148.6393,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001465983179,
+     "baseTokenPriceUsd": 1.465983179e-06,
      "quoteTokenPriceUsd": 0.00145118261,
      "marketCapUsd": 1391608.99940691,
      "fdvUsd": 1391604.7648061,
@@ -577,14 +577,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001465983179
+     "priceUsd": 1.465983179e-06
     },
     {
      "id": "7HP8MLauJTYZ6dBohg3p3CiJ1wi8CRDMWdmZtSw8ze2p",
      "name": "Games / TWO",
      "reserveUsd": 1149.2804,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001465259382,
+     "baseTokenPriceUsd": 1.465259382e-06,
      "quoteTokenPriceUsd": 0.001314578677,
      "marketCapUsd": 1260612.89925575,
      "fdvUsd": 1260609.06326992,
@@ -599,14 +599,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001465259382
+     "priceUsd": 1.465259382e-06
     },
     {
      "id": "BLfb91rW6yeH13hv2xpkTJQLKpWE5s2GYiMTFj6J7j5q",
      "name": "Broccoli / TWO",
      "reserveUsd": 1111.7348,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001440446968,
+     "baseTokenPriceUsd": 1.440446968e-06,
      "quoteTokenPriceUsd": 0.00128245752,
      "marketCapUsd": 1229810.3725134,
      "fdvUsd": 1229806.63025821,
@@ -621,14 +621,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001440446968
+     "priceUsd": 1.440446968e-06
     },
     {
      "id": "DE2TFuGTGuF262WF5RC5gVoya3DaDGy9cZzVMPSBt3qT",
      "name": "Private / TWO",
      "reserveUsd": 1148.068,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00000140983843,
+     "baseTokenPriceUsd": 1.40983843e-06,
      "quoteTokenPriceUsd": 0.001119632341,
      "marketCapUsd": 1073669.45484733,
      "fdvUsd": 1073666.18772162,
@@ -643,14 +643,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000140983843
+     "priceUsd": 1.40983843e-06
     },
     {
      "id": "Buroe6uJkJsGM7xhABANMachJ5ntVWhkvDgo1XLPGaUC",
      "name": "two / TWO",
      "reserveUsd": 1137.2181,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001474833851,
+     "baseTokenPriceUsd": 1.474833851e-06,
      "quoteTokenPriceUsd": 0.002315140032,
      "marketCapUsd": 2220099.44249429,
      "fdvUsd": 2220092.68683598,
@@ -665,14 +665,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001474833851
+     "priceUsd": 1.474833851e-06
     },
     {
      "id": "32u5LGZANkGApHthqJRKcAMNSBjjfNBtXdRom8fWDdgy",
      "name": "INFINITE / TWO",
      "reserveUsd": 1048.2438,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001369183789,
+     "baseTokenPriceUsd": 1.369183789e-06,
      "quoteTokenPriceUsd": 0.002101410871,
      "marketCapUsd": 2015144.24124412,
      "fdvUsd": 2015138.10925487,
@@ -687,14 +687,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001369183789
+     "priceUsd": 1.369183789e-06
     },
     {
      "id": "5ZP7iNSNA5SFbLqDBH9xPmiG7Duj5EMhBEsT3SrUa3HJ",
      "name": "twoclicks / TWO",
      "reserveUsd": 980.1242,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001205857124,
+     "baseTokenPriceUsd": 1.205857124e-06,
      "quoteTokenPriceUsd": 0.00122519257,
      "marketCapUsd": 1174896.24990647,
      "fdvUsd": 1174892.67475238,
@@ -709,14 +709,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001205857124
+     "priceUsd": 1.205857124e-06
     },
     {
      "id": "DUXRAGrKSNTkKi5QSTSx5fAQqmiRb4cemZX1rv8K7gav",
      "name": "SCAM / TWO",
      "reserveUsd": 745.3003,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 9.247693336e-7,
+     "baseTokenPriceUsd": 9.247693336e-07,
      "quoteTokenPriceUsd": 0.000789530465,
      "marketCapUsd": 757118.844195578,
      "fdvUsd": 757116.540318504,
@@ -731,14 +731,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 9.247693336e-7
+     "priceUsd": 9.247693336e-07
     },
     {
      "id": "B4M6pa3Kt6nCQRR5R2cSYiWHUYWdnQxqVJkjnhirSWWN",
      "name": "advay / TWO",
      "reserveUsd": 722.3776,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 9.439451093e-7,
+     "baseTokenPriceUsd": 9.439451093e-07,
      "quoteTokenPriceUsd": 0.00145025482,
      "marketCapUsd": 1390719.29682595,
      "fdvUsd": 1390715.06493247,
@@ -753,7 +753,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 9.439451093e-7
+     "priceUsd": 9.439451093e-07
     },
     {
      "id": "25HxocQbkUEiLKChAp9QPjNoxCDYtFBPfiX1AZx6KftX",
@@ -777,7 +777,25 @@
      "source": "CoinGecko API onchain pool data",
      "priceUsd": 0.002049407459
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "name": "TwoStrangers",
+    "symbol": "TWO",
+    "decimals": 6,
+    "holderCount": 10200,
+    "holders": {
+     "top10Share": 0.175118,
+     "top20Share": 0.262217,
+     "restShare": 0.622843,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:28:23Z",
+     "flag": "spread"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 89.0909090909091
+   }
   },
   "Punch": {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -921,7 +939,7 @@
      "name": "Bodie / Punch",
      "reserveUsd": 1235.9795,
      "dailyVolumeUsd": 568.0855488995,
-     "baseTokenPriceUsd": 0.000001727394998,
+     "baseTokenPriceUsd": 1.727394998e-06,
      "quoteTokenPriceUsd": 0.0016802931151051479,
      "marketCapUsd": 1679727.8251616,
      "fdvUsd": 1679727.8251616,
@@ -936,14 +954,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001727394998
+     "priceUsd": 1.727394998e-06
     },
     {
      "id": "GYvxryw7pRijBrVGmoZzJaAkcdP9nBh4PUMnTEpmTFwr",
      "name": "Tama / Punch",
      "reserveUsd": 1165.3883,
      "dailyVolumeUsd": 454.9018981995,
-     "baseTokenPriceUsd": 0.000001503350122,
+     "baseTokenPriceUsd": 1.503350122e-06,
      "quoteTokenPriceUsd": 0.0015617998695169999,
      "marketCapUsd": 1561274.44347548,
      "fdvUsd": 1561274.44347547,
@@ -958,14 +976,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001503350122
+     "priceUsd": 1.503350122e-06
     },
     {
      "id": "61Ahck2NwTwQMNPjR2xz5oyUAhE2e5pjcotTSnQExjtg",
      "name": "Sakura / Punch",
      "reserveUsd": 15663.6573,
      "dailyVolumeUsd": 13.4343749516,
-     "baseTokenPriceUsd": 0.00002074631982,
+     "baseTokenPriceUsd": 2.074631982e-05,
      "quoteTokenPriceUsd": 0.0021773043284254306,
      "marketCapUsd": 2176571.83227352,
      "fdvUsd": 2176571.83227352,
@@ -980,14 +998,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00002074631982
+     "priceUsd": 2.074631982e-05
     },
     {
      "id": "8TvQVhnbnVXNY1ee9m9CBJLoh1WFePpwbSB5hFkn2GQE",
-     "name": "きなこ / Punch",
+     "name": "\u304d\u306a\u3053 / Punch",
      "reserveUsd": 1102.1315,
      "dailyVolumeUsd": 68.2729687734,
-     "baseTokenPriceUsd": 0.00000139610064,
+     "baseTokenPriceUsd": 1.39610064e-06,
      "quoteTokenPriceUsd": 0.0015334765089073798,
      "marketCapUsd": 1532960.61150748,
      "fdvUsd": 1532960.61150748,
@@ -1002,14 +1020,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000139610064
+     "priceUsd": 1.39610064e-06
     },
     {
      "id": "CNRFU8s8QgLUQ9ezUMosP9brrpENqG4QdZdLwK7fZNK4",
      "name": "Bodie / Punch",
      "reserveUsd": 1209.7549,
      "dailyVolumeUsd": 55.2296586461,
-     "baseTokenPriceUsd": 0.000001571581802,
+     "baseTokenPriceUsd": 1.571581802e-06,
      "quoteTokenPriceUsd": 0.0016675112708357711,
      "marketCapUsd": 1666950.28100389,
      "fdvUsd": 1666950.28100389,
@@ -1024,14 +1042,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001571581802
+     "priceUsd": 1.571581802e-06
     },
     {
      "id": "9UNBXF3mRfRALd3xmQshEowYySPvWSE16WQ3bZNzKBXa",
      "name": "RIPPUNCH / Punch",
      "reserveUsd": 1352.5374,
      "dailyVolumeUsd": 22.0725202593,
-     "baseTokenPriceUsd": 0.000001772053021,
+     "baseTokenPriceUsd": 1.772053021e-06,
      "quoteTokenPriceUsd": 0.0020731890851310563,
      "marketCapUsd": 2072491.61578457,
      "fdvUsd": 2072491.61578457,
@@ -1046,14 +1064,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001772053021
+     "priceUsd": 1.772053021e-06
     },
     {
      "id": "E1wmsA54CZvyCBDXLSH9vVfcBYJxHGguwAkhAyM8XUfQ",
      "name": "ORANMAMA / Punch",
      "reserveUsd": 705.7046,
      "dailyVolumeUsd": 36.6596677392,
-     "baseTokenPriceUsd": 8.945352162e-7,
+     "baseTokenPriceUsd": 8.945352162e-07,
      "quoteTokenPriceUsd": 0.0015644834698754218,
      "marketCapUsd": 1563957.14100791,
      "fdvUsd": 1563957.14100791,
@@ -1068,14 +1086,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 8.945352162e-7
+     "priceUsd": 8.945352162e-07
     },
     {
      "id": "2dQiTypKMZEb7WBixgu1vYHm54icC3gfp4E4EMFL7aUH",
      "name": "balantidiasis / Punch",
      "reserveUsd": 711.8829,
      "dailyVolumeUsd": 27.6867058273,
-     "baseTokenPriceUsd": 9.488096623e-7,
+     "baseTokenPriceUsd": 9.488096623e-07,
      "quoteTokenPriceUsd": 0.002132868638505702,
      "marketCapUsd": 2132151.09156022,
      "fdvUsd": 2132151.09156022,
@@ -1090,14 +1108,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 9.488096623e-7
+     "priceUsd": 9.488096623e-07
     },
     {
      "id": "FZYV4AdGyZKSMbTQoRgbiVhRnGHWxxdG8vQJjXnsJbpz",
      "name": "ORANMAMA / Punch",
      "reserveUsd": 410.347,
      "dailyVolumeUsd": 10.4011462821,
-     "baseTokenPriceUsd": 5.324049915e-7,
+     "baseTokenPriceUsd": 5.324049915e-07,
      "quoteTokenPriceUsd": 0.0018463085628002151,
      "marketCapUsd": 1845687.42137325,
      "fdvUsd": 1845687.42137325,
@@ -1112,14 +1130,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 5.324049915e-7
+     "priceUsd": 5.324049915e-07
     },
     {
      "id": "BUdWYrmi5nK6ndwqB7RCFZwB6WSmi3RTjXXZHnsK9LPk",
      "name": "PUNCHMAS / Punch",
      "reserveUsd": 472.2029,
      "dailyVolumeUsd": 0.2987133279,
-     "baseTokenPriceUsd": 6.216155697e-7,
+     "baseTokenPriceUsd": 6.216155697e-07,
      "quoteTokenPriceUsd": 0.0021946236156905473,
      "marketCapUsd": 2193885.29292491,
      "fdvUsd": 2193885.29292491,
@@ -1134,14 +1152,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 6.216155697e-7
+     "priceUsd": 6.216155697e-07
     },
     {
      "id": "6Z3kSSS95bHq1iCaZ8tPmMTFFkKerrMowBzwqXQQehtv",
      "name": "BabyPunch / Punch",
      "reserveUsd": 578.2076,
      "dailyVolumeUsd": 0.01207740062,
-     "baseTokenPriceUsd": 7.668368223e-7,
+     "baseTokenPriceUsd": 7.668368223e-07,
      "quoteTokenPriceUsd": 0.001820304595509845,
      "marketCapUsd": 1819692.20242629,
      "fdvUsd": 1819692.20242629,
@@ -1156,14 +1174,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 7.668368223e-7
+     "priceUsd": 7.668368223e-07
     },
     {
      "id": "yYo7K5PBwv4o4xVJk94BrmtZm2Tj9FqHWwzWDCPZTcy",
      "name": "OSARU / Punch",
      "reserveUsd": 49638.3,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00006155797678,
+     "baseTokenPriceUsd": 6.155797678e-05,
      "quoteTokenPriceUsd": 0.00538879489,
      "marketCapUsd": 5386981.9732346,
      "fdvUsd": 5386981.9732346,
@@ -1178,14 +1196,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00006155797678
+     "priceUsd": 6.155797678e-05
     },
     {
      "id": "AupuzkJZJP39h5rVDvpSv5BBdt7hoEp7Ps7j6ZSj4P8n",
      "name": "BabyPunch / Punch",
      "reserveUsd": 45357.2583,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00005683895211,
+     "baseTokenPriceUsd": 5.683895211e-05,
      "quoteTokenPriceUsd": 0.00485123751,
      "marketCapUsd": 4849605.44012272,
      "fdvUsd": 4849605.44012272,
@@ -1200,14 +1218,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005683895211
+     "priceUsd": 5.683895211e-05
     },
     {
      "id": "APeGaqziZ4dvGe2Mwtbb1PPGLcb5boNmTfYL7g2gAjvs",
      "name": "OSARU / Punch",
      "reserveUsd": 44987.4464,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00005635877648,
+     "baseTokenPriceUsd": 5.635877648e-05,
      "quoteTokenPriceUsd": 0.005175968033,
      "marketCapUsd": 5174226.71617208,
      "fdvUsd": 5174226.71617207,
@@ -1222,14 +1240,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005635877648
+     "priceUsd": 5.635877648e-05
     },
     {
      "id": "Fenp1bpjsWwt1zrrorGv3v4CWs58nU3qHFYXkXDneF7M",
      "name": "Sakura / Punch",
      "reserveUsd": 43170.6255,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00005380147403,
+     "baseTokenPriceUsd": 5.380147403e-05,
      "quoteTokenPriceUsd": 0.005552258556,
      "marketCapUsd": 5550390.64623029,
      "fdvUsd": 5550390.64623029,
@@ -1244,14 +1262,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005380147403
+     "priceUsd": 5.380147403e-05
     },
     {
      "id": "6rWfipSxtzP4RBpyd9fKyD9nyhV6tHHnkT1ih6LtR8E8",
      "name": "Osaru / Punch",
      "reserveUsd": 40979.876,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00005150919,
+     "baseTokenPriceUsd": 5.150919e-05,
      "quoteTokenPriceUsd": 0.004568792715,
      "marketCapUsd": 4567255.66616446,
      "fdvUsd": 4567255.66616445,
@@ -1266,14 +1284,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005150919
+     "priceUsd": 5.150919e-05
     },
     {
      "id": "Bv7w7CYWtby2ghgJ8rT9kXXEfPFaLWnFswn9rTrA4QoV",
      "name": "Aerial / Punch",
      "reserveUsd": 41004.4547,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.0000508020199,
+     "baseTokenPriceUsd": 5.08020199e-05,
      "quoteTokenPriceUsd": 0.005976889184,
      "marketCapUsd": 5974878.41854543,
      "fdvUsd": 5974878.41854542,
@@ -1288,14 +1306,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.0000508020199
+     "priceUsd": 5.08020199e-05
     },
     {
      "id": "27ff2W11wbABKTaLzhBH9D8fpaeChMafKRQXSFzErs3c",
      "name": "Sakura / Punch",
      "reserveUsd": 40722.4382,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00005061450027,
+     "baseTokenPriceUsd": 5.061450027e-05,
      "quoteTokenPriceUsd": 0.00605821335,
      "marketCapUsd": 6056175.22519199,
      "fdvUsd": 6056175.22519199,
@@ -1310,14 +1328,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005061450027
+     "priceUsd": 5.061450027e-05
     },
     {
      "id": "3QC3yDvJsFVML67xBrAMEcEBChZxMC4td92Xymy6Ciaq",
      "name": "Osaru / Punch",
      "reserveUsd": 39773.3118,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004896512683,
+     "baseTokenPriceUsd": 4.896512683e-05,
      "quoteTokenPriceUsd": 0.004511261191,
      "marketCapUsd": 4509743.49711608,
      "fdvUsd": 4509743.49711608,
@@ -1332,14 +1350,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004896512683
+     "priceUsd": 4.896512683e-05
     },
     {
      "id": "H6SVsFubTd3sBpyFo7qNPkvBsf7zY9MZkp4FxgGMebWJ",
      "name": "OPM / Punch",
      "reserveUsd": 38937.3844,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004886714511,
+     "baseTokenPriceUsd": 4.886714511e-05,
      "quoteTokenPriceUsd": 0.005396830894,
      "marketCapUsd": 5395015.27373472,
      "fdvUsd": 5395015.27373471,
@@ -1354,7 +1372,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004886714511
+     "priceUsd": 4.886714511e-05
     },
     {
      "id": "2x2npFEsE5TXa5TLwqFjsVdyJwiDT4FfQrwQ3QdsNVdh",
@@ -1383,7 +1401,7 @@
      "name": "Aerial / Punch",
      "reserveUsd": 38578.8672,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004832371462,
+     "baseTokenPriceUsd": 4.832371462e-05,
      "quoteTokenPriceUsd": 0.005628396528,
      "marketCapUsd": 5626503.00363394,
      "fdvUsd": 5626503.00363394,
@@ -1398,14 +1416,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004832371462
+     "priceUsd": 4.832371462e-05
     },
     {
      "id": "3fhsVN5TYiwShbzuiFwU91k3xHano3dtgUhqG33z6wfo",
      "name": "BabyPunch / Punch",
      "reserveUsd": 37641.1571,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004732728555,
+     "baseTokenPriceUsd": 4.732728555e-05,
      "quoteTokenPriceUsd": 0.004902986682,
      "marketCapUsd": 4901337.20248969,
      "fdvUsd": 4901337.20248969,
@@ -1420,14 +1438,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004732728555
+     "priceUsd": 4.732728555e-05
     },
     {
      "id": "6mekTVu9PLhpQm8Pmc2Gtu7f8rSLG1vju5g88Vrgurj3",
      "name": "Sakura / Punch",
      "reserveUsd": 37449.5389,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004730779804,
+     "baseTokenPriceUsd": 4.730779804e-05,
      "quoteTokenPriceUsd": 0.00477268748,
      "marketCapUsd": 4771081.83619186,
      "fdvUsd": 4771081.83619185,
@@ -1442,14 +1460,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004730779804
+     "priceUsd": 4.730779804e-05
     },
     {
      "id": "AZJyx1JcHnnQXTPnJpLZR8Js6PphVbhaF95tBHLBV71",
      "name": "Osaru / Punch",
      "reserveUsd": 36173.4382,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00004532710276,
+     "baseTokenPriceUsd": 4.532710276e-05,
      "quoteTokenPriceUsd": 0.00464981174,
      "marketCapUsd": 4648247.4344676,
      "fdvUsd": 4648247.4344676,
@@ -1464,9 +1482,27 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004532710276
+     "priceUsd": 4.532710276e-05
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "name": "\u30d1\u30f3\u30c1",
+    "symbol": "Punch",
+    "decimals": 6,
+    "holderCount": 31139,
+    "holders": {
+     "top10Share": 0.203694,
+     "top20Share": 0.280763,
+     "restShare": 0.609595,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:30:32Z",
+     "flag": "spread"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 91.68831168831169
+   }
   },
   "snowball": {
    "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
@@ -1566,7 +1602,7 @@
      "name": "SNOWFLAKE / snowball",
      "reserveUsd": 1672.1043,
      "dailyVolumeUsd": 247.5444070718,
-     "baseTokenPriceUsd": 0.000002230437203,
+     "baseTokenPriceUsd": 2.230437203e-06,
      "quoteTokenPriceUsd": 0.0008327652851583403,
      "marketCapUsd": 782724.670330366,
      "fdvUsd": 782706.642718821,
@@ -1581,7 +1617,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002230437203
+     "priceUsd": 2.230437203e-06
     },
     {
      "id": "9hvWXq7MuEgfwhRezWnMS4tTKDU664jw3EiSoTeR5dwK",
@@ -1589,7 +1625,7 @@
      "reserveUsd": 722.6424,
      "dailyVolumeUsd": 380.4570884932,
      "baseTokenPriceUsd": 0.0006007386971,
-     "quoteTokenPriceUsd": 0.000051706748015472767,
+     "quoteTokenPriceUsd": 5.1706748015472767e-05,
      "marketCapUsd": 564640.489970575,
      "fdvUsd": 564627.485245157,
      "poolCreatedAt": "2025-12-25T12:01:01Z",
@@ -1610,7 +1646,7 @@
      "name": "SNOWFLAKE / snowball",
      "reserveUsd": 1187.5246,
      "dailyVolumeUsd": 155.3837895687,
-     "baseTokenPriceUsd": 0.00000153260765,
+     "baseTokenPriceUsd": 1.53260765e-06,
      "quoteTokenPriceUsd": 0.0006819455101286882,
      "marketCapUsd": 640967.610095874,
      "fdvUsd": 640952.847414275,
@@ -1625,7 +1661,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000153260765
+     "priceUsd": 1.53260765e-06
     },
     {
      "id": "9ihTF35b8Uc6NSqMzRA6ejmja4vBTNCPR3FCYEsTqTdA",
@@ -1655,7 +1691,7 @@
      "reserveUsd": 356.4423,
      "dailyVolumeUsd": 128.5372536249,
      "baseTokenPriceUsd": 0.0005797252671,
-     "quoteTokenPriceUsd": 0.0000030410589262465017,
+     "quoteTokenPriceUsd": 3.0410589262465017e-06,
      "marketCapUsd": 544889.750641746,
      "fdvUsd": 544877.200812756,
      "poolCreatedAt": "2025-12-22T07:45:52Z",
@@ -1676,7 +1712,7 @@
      "name": "ROCKBALL / snowball",
      "reserveUsd": 1176.5903,
      "dailyVolumeUsd": 12.3261270753,
-     "baseTokenPriceUsd": 0.000001515506888,
+     "baseTokenPriceUsd": 1.515506888e-06,
      "quoteTokenPriceUsd": 0.0007049126188503333,
      "marketCapUsd": 662554.632181183,
      "fdvUsd": 662539.372310134,
@@ -1691,7 +1727,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001515506888
+     "priceUsd": 1.515506888e-06
     },
     {
      "id": "C4vZWki5YhUAVXEsdDouHjZNBveQ8AeuuNviXALSk2e5",
@@ -1699,7 +1735,7 @@
      "reserveUsd": 144.5541,
      "dailyVolumeUsd": 33.3059752441,
      "baseTokenPriceUsd": 0.0005746025532,
-     "quoteTokenPriceUsd": 0.000002305074598696566,
+     "quoteTokenPriceUsd": 2.305074598696566e-06,
      "marketCapUsd": 540074.859075016,
      "fdvUsd": 540062.420141974,
      "poolCreatedAt": "2025-12-27T08:17:28Z",
@@ -1720,7 +1756,7 @@
      "name": "FIREBALL / snowball",
      "reserveUsd": 1135.3305,
      "dailyVolumeUsd": 0.0539173693,
-     "baseTokenPriceUsd": 0.000001481613433,
+     "baseTokenPriceUsd": 1.481613433e-06,
      "quoteTokenPriceUsd": 0.0007482440290415603,
      "marketCapUsd": 703282.271002521,
      "fdvUsd": 703266.073097858,
@@ -1735,14 +1771,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001481613433
+     "priceUsd": 1.481613433e-06
     },
     {
      "id": "GTBUNBXXo1yiQ58ajvrFJUhNLtprYqvFj3MHujogZeX4",
      "name": "HSNOW / snowball",
      "reserveUsd": 1130.9248,
      "dailyVolumeUsd": 0.05385769465,
-     "baseTokenPriceUsd": 0.000001480749676,
+     "baseTokenPriceUsd": 1.480749676e-06,
      "quoteTokenPriceUsd": 0.0007590299133636572,
      "marketCapUsd": 713420.034788664,
      "fdvUsd": 713403.603392359,
@@ -1757,7 +1793,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001480749676
+     "priceUsd": 1.480749676e-06
     },
     {
      "id": "23gbCMkmaLGWQEmUJ3TbTHh7BMWFUAT6HaPjVSSfQ8KE",
@@ -1919,7 +1955,7 @@
      "reserveUsd": 3721.0339,
      "dailyVolumeUsd": 0,
      "baseTokenPriceUsd": 0.004006585375,
-     "quoteTokenPriceUsd": 0.00006148016533,
+     "quoteTokenPriceUsd": 6.148016533e-05,
      "marketCapUsd": 3921750.51214734,
      "fdvUsd": 3921553.59046632,
      "poolCreatedAt": "2026-01-08T20:53:48Z",
@@ -1984,7 +2020,7 @@
      "name": "Frosty / snowball",
      "reserveUsd": 1229.4341,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001621255244,
+     "baseTokenPriceUsd": 1.621255244e-06,
      "quoteTokenPriceUsd": 0.0006696833714185983,
      "marketCapUsd": 629442.299602683,
      "fdvUsd": 629427.802370518,
@@ -1999,14 +2035,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001621255244
+     "priceUsd": 1.621255244e-06
     },
     {
      "id": "5gQuQGRMg4Hw8S5nn3dpWZtCdDSzi9KX8qfdgQrAnPQw",
      "name": "SNOWNIGGA / snowball",
      "reserveUsd": 1204.806,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001588028675,
+     "baseTokenPriceUsd": 1.588028675e-06,
      "quoteTokenPriceUsd": 0.0005981800663457013,
      "marketCapUsd": 562235.606566634,
      "fdvUsd": 562222.657230174,
@@ -2021,14 +2057,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001588028675
+     "priceUsd": 1.588028675e-06
     },
     {
      "id": "4ovpmybLJWR7ozr3b1zpfMWGJQax7jJyBrLeQUu94w3e",
      "name": "SCAT / snowball",
      "reserveUsd": 1195.9614,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001566104392,
+     "baseTokenPriceUsd": 1.566104392e-06,
      "quoteTokenPriceUsd": 0.0006876976439456572,
      "marketCapUsd": 646374.099926592,
      "fdvUsd": 646359.212723431,
@@ -2043,14 +2079,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001566104392
+     "priceUsd": 1.566104392e-06
     },
     {
      "id": "CHSGzbHEEzHCht9fefPgNm8fLoSy47anC5Zqp3dHZ6HR",
      "name": "SNOWBALL / snowball",
      "reserveUsd": 1193.2021,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001577624185,
+     "baseTokenPriceUsd": 1.577624185e-06,
      "quoteTokenPriceUsd": 0.0007533026393,
      "marketCapUsd": 708036.910896179,
      "fdvUsd": 708020.603483275,
@@ -2065,14 +2101,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001577624185
+     "priceUsd": 1.577624185e-06
     },
     {
      "id": "8Bdb9HpTdQjep1ZP6xUvFMxKa8S9XsmjeYtMJABKxUbJ",
      "name": "testicle / snowball",
      "reserveUsd": 1132.7612,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001495104827,
+     "baseTokenPriceUsd": 1.495104827e-06,
      "quoteTokenPriceUsd": 0.0005839289674871934,
      "marketCapUsd": 548840.851940485,
      "fdvUsd": 548828.21111025,
@@ -2087,14 +2123,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001495104827
+     "priceUsd": 1.495104827e-06
     },
     {
      "id": "4UpvxPgXEvQbEYyoX7QH3N9wiVSj2f5Zw4uWeky2zu4f",
      "name": "shitball / snowball",
      "reserveUsd": 1098.2587,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001448023016,
+     "baseTokenPriceUsd": 1.448023016e-06,
      "quoteTokenPriceUsd": 0.0005515782967233481,
      "marketCapUsd": 518434.123226064,
      "fdvUsd": 518422.182719601,
@@ -2109,14 +2145,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001448023016
+     "priceUsd": 1.448023016e-06
     },
     {
      "id": "nHKKQASPVJHrsYWLfR6KmoQNfcnfKxV3TxSEKXyxbcE",
      "name": "snowman / snowball",
      "reserveUsd": 1068.172,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001407536213,
+     "baseTokenPriceUsd": 1.407536213e-06,
      "quoteTokenPriceUsd": 0.0005541314965701819,
      "marketCapUsd": 520833.902064132,
      "fdvUsd": 520821.906286278,
@@ -2131,14 +2167,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001407536213
+     "priceUsd": 1.407536213e-06
     },
     {
      "id": "EGqcN9AJJ7Uu1foyJhRDhnSEfbcfXq2n434bm4m7SKuU",
      "name": "BURNBALL / snowball",
      "reserveUsd": 1017.7974,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001343729871,
+     "baseTokenPriceUsd": 1.343729871e-06,
      "quoteTokenPriceUsd": 0.0006585388042333264,
      "marketCapUsd": 618967.406098438,
      "fdvUsd": 618953.150122641,
@@ -2153,14 +2189,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001343729871
+     "priceUsd": 1.343729871e-06
     },
     {
      "id": "FCgPjGtq9vWyctRooYPRk699VU5JLgnEgh8Xqxw4cPhp",
      "name": "testicle / snowball",
      "reserveUsd": 999.7315,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001318832335,
+     "baseTokenPriceUsd": 1.318832335e-06,
      "quoteTokenPriceUsd": 0.0005663074642940607,
      "marketCapUsd": 532278.219559684,
      "fdvUsd": 532265.960197817,
@@ -2175,15 +2211,15 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001318832335
+     "priceUsd": 1.318832335e-06
     },
     {
      "id": "89JY3Z5adyb8xxDQC1V5N8MDvRtMJ64TrtinG3X5tUSQ",
-     "name": "SNØW / snowball",
+     "name": "SN\u00d8W / snowball",
      "reserveUsd": 1246.6128,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.00000157468625,
-     "quoteTokenPriceUsd": 0.00006133359539,
+     "baseTokenPriceUsd": 1.57468625e-06,
+     "quoteTokenPriceUsd": 6.133359539e-05,
      "marketCapUsd": 57648.0781408723,
      "fdvUsd": 57646.7503979271,
      "poolCreatedAt": "2026-11-26T05:33:34Z",
@@ -2197,15 +2233,15 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000157468625
+     "priceUsd": 1.57468625e-06
     },
     {
      "id": "3Ag7WB2nYwnrN8MwLq2yLt1bsAwKjPLRnQVMJi28XeQm",
-     "name": "SNØW / snowball",
+     "name": "SN\u00d8W / snowball",
      "reserveUsd": 1245.9929,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.000001572101258,
-     "quoteTokenPriceUsd": 0.00006123345102,
+     "baseTokenPriceUsd": 1.572101258e-06,
+     "quoteTokenPriceUsd": 6.123345102e-05,
      "marketCapUsd": 57553.9514158626,
      "fdvUsd": 57552.6258408318,
      "poolCreatedAt": "2026-11-26T05:36:42Z",
@@ -2219,9 +2255,27 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001572101258
+     "priceUsd": 1.572101258e-06
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+    "name": "snowball",
+    "symbol": "snowball",
+    "decimals": 6,
+    "holderCount": 8683,
+    "holders": {
+     "top10Share": 0.559987,
+     "top20Share": 0.652327,
+     "restShare": 0.25424199999999997,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:30:09Z",
+     "flag": "concentrated"
+    },
+    "mintAuthority": "no",
+    "freezeAuthority": "no",
+    "gtScore": 42.81714285714286
+   }
   },
   "ETCHY": {
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -2299,7 +2353,7 @@
      "name": "YHCTE / ETCHY",
      "reserveUsd": 40177.6998,
      "dailyVolumeUsd": 10724.1310157385,
-     "baseTokenPriceUsd": 0.00004052747139,
+     "baseTokenPriceUsd": 4.052747139e-05,
      "quoteTokenPriceUsd": 0.006802085057300731,
      "marketCapUsd": 5890475.35492767,
      "fdvUsd": 5887215.45450483,
@@ -2314,7 +2368,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00004052747139
+     "priceUsd": 4.052747139e-05
     },
     {
      "id": "FtWS1tPAX7EMAoiZH2eBXxvdnaXehAoZb1A2rqoQN6pk",
@@ -2409,7 +2463,7 @@
      "name": "ROOLES / ETCHY",
      "reserveUsd": 2058.8857,
      "dailyVolumeUsd": 13878.81514822,
-     "baseTokenPriceUsd": 0.00009582154654,
+     "baseTokenPriceUsd": 9.582154654e-05,
      "quoteTokenPriceUsd": 0.006600081347532381,
      "marketCapUsd": 5715544.01196875,
      "fdvUsd": 5712380.92185824,
@@ -2424,14 +2478,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00009582154654
+     "priceUsd": 9.582154654e-05
     },
     {
      "id": "2CjxLtzDSFVPmmT73PSfhYErRqdaxEbbqpPXuzTLcMKS",
      "name": "RUNE10 / ETCHY",
      "reserveUsd": 2192.2248,
      "dailyVolumeUsd": 10441.6031016203,
-     "baseTokenPriceUsd": 0.000002171233102,
+     "baseTokenPriceUsd": 2.171233102e-06,
      "quoteTokenPriceUsd": 0.008098009473191461,
      "marketCapUsd": 7012721.07360773,
      "fdvUsd": 7008840.10118774,
@@ -2446,7 +2500,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002171233102
+     "priceUsd": 2.171233102e-06
     },
     {
      "id": "5VaQAiHodfs8PypnuzL4XwL2hwKcgbPE4aXd5ughG4vX",
@@ -2475,7 +2529,7 @@
      "name": "DUSKLAND / ETCHY",
      "reserveUsd": 2270.9928,
      "dailyVolumeUsd": 3665.9971019351,
-     "baseTokenPriceUsd": 0.000002359002851,
+     "baseTokenPriceUsd": 2.359002851e-06,
      "quoteTokenPriceUsd": 0.007376909232357365,
      "marketCapUsd": 6388262.07886073,
      "fdvUsd": 6384726.69385403,
@@ -2490,14 +2544,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002359002851
+     "priceUsd": 2.359002851e-06
     },
     {
      "id": "Dx7aghX4jhSwhS2tV4Je2W5tHJCP9Ze9xcQoHqbaXk1q",
      "name": "ESTR / ETCHY",
      "reserveUsd": 2005.4516,
      "dailyVolumeUsd": 3657.178224658,
-     "baseTokenPriceUsd": 0.000002038249091,
+     "baseTokenPriceUsd": 2.038249091e-06,
      "quoteTokenPriceUsd": 0.008218194424591358,
      "marketCapUsd": 7116798.93918726,
      "fdvUsd": 7112860.36810883,
@@ -2512,14 +2566,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002038249091
+     "priceUsd": 2.038249091e-06
     },
     {
      "id": "2WYzi2n52zvAJVb95SXMy8yYGbZUSEoHPi91QdAdZyt3",
      "name": "EI / ETCHY",
      "reserveUsd": 48904.723,
      "dailyVolumeUsd": 143.2898076869,
-     "baseTokenPriceUsd": 0.00005066267887,
+     "baseTokenPriceUsd": 5.066267887e-05,
      "quoteTokenPriceUsd": 0.008834804371815727,
      "marketCapUsd": 7650771.34134504,
      "fdvUsd": 7646537.25984433,
@@ -2534,14 +2588,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00005066267887
+     "priceUsd": 5.066267887e-05
     },
     {
      "id": "E28NpZe4HDgWwuDoX7mG89rMzqUY9LXFr6jrihxQ2wFQ",
      "name": "EBALL / ETCHY",
      "reserveUsd": 2037.993,
      "dailyVolumeUsd": 3066.3060353503,
-     "baseTokenPriceUsd": 0.000002055508831,
+     "baseTokenPriceUsd": 2.055508831e-06,
      "quoteTokenPriceUsd": 0.007584166353816848,
      "marketCapUsd": 6567742.77570676,
      "fdvUsd": 6564108.06268929,
@@ -2556,14 +2610,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000002055508831
+     "priceUsd": 2.055508831e-06
     },
     {
      "id": "DNNwgBo3X1iwKTLpty39KtLB1H1pDraYfYdXr8DRftDt",
      "name": "ESTR / ETCHY",
      "reserveUsd": 1969.7664,
      "dailyVolumeUsd": 3005.0627455652,
-     "baseTokenPriceUsd": 0.000001925140308,
+     "baseTokenPriceUsd": 1.925140308e-06,
      "quoteTokenPriceUsd": 0.007208296294717932,
      "marketCapUsd": 6242246.50491241,
      "fdvUsd": 6238791.92768481,
@@ -2578,14 +2632,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001925140308
+     "priceUsd": 1.925140308e-06
     },
     {
      "id": "HgoDH77ZCGxmBwemxGHUHrT52ucFudE2n8yggKpv8Zm9",
      "name": "ETY25 / ETCHY",
      "reserveUsd": 1927.2907,
      "dailyVolumeUsd": 2501.9871424511,
-     "baseTokenPriceUsd": 0.00000197953592,
+     "baseTokenPriceUsd": 1.97953592e-06,
      "quoteTokenPriceUsd": 0.007961536175146366,
      "marketCapUsd": 6894537.8118625,
      "fdvUsd": 6890722.24429385,
@@ -2600,14 +2654,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000197953592
+     "priceUsd": 1.97953592e-06
     },
     {
      "id": "8mNKCXk3jeHVdP3XfuN91pxmobw6ugcSy3YTcegURVRM",
      "name": "ESTR / ETCHY",
      "reserveUsd": 1982.2828,
      "dailyVolumeUsd": 2058.8328362935,
-     "baseTokenPriceUsd": 0.000001982627358,
+     "baseTokenPriceUsd": 1.982627358e-06,
      "quoteTokenPriceUsd": 0.006806736143413934,
      "marketCapUsd": 5894503.10640279,
      "fdvUsd": 5891240.97694614,
@@ -2622,14 +2676,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001982627358
+     "priceUsd": 1.982627358e-06
     },
     {
      "id": "Fn1ngXB7JnGqecAGtNvfj6HThFyxGFmEYvtrkXpQwAvs",
      "name": "ETCHY25 / ETCHY",
      "reserveUsd": 1945.7825,
      "dailyVolumeUsd": 1772.6327399677,
-     "baseTokenPriceUsd": 0.000001991638232,
+     "baseTokenPriceUsd": 1.991638232e-06,
      "quoteTokenPriceUsd": 0.008199778272064731,
      "marketCapUsd": 7100850.90388973,
      "fdvUsd": 7096921.15875553,
@@ -2644,14 +2698,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001991638232
+     "priceUsd": 1.991638232e-06
     },
     {
      "id": "3qzpqNmKuDbNGa9Thk4qEDAmbHqxwyTnEaTKb2hfLcx1",
      "name": "RUNE10 / ETCHY",
      "reserveUsd": 2015.2549,
      "dailyVolumeUsd": 1704.703813223,
-     "baseTokenPriceUsd": 0.000001988068864,
+     "baseTokenPriceUsd": 1.988068864e-06,
      "quoteTokenPriceUsd": 0.006686216752220896,
      "marketCapUsd": 5790135.62236913,
      "fdvUsd": 5786931.25185124,
@@ -2666,7 +2720,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001988068864
+     "priceUsd": 1.988068864e-06
     },
     {
      "id": "9VdYfkjSwaWF19CZygyG5tHmUGmfF3BhPGq7Hadxg3iP",
@@ -2717,7 +2771,7 @@
      "name": "ECAT / ETCHY",
      "reserveUsd": 3268.2352,
      "dailyVolumeUsd": 381.6533883589,
-     "baseTokenPriceUsd": 0.000003384996643,
+     "baseTokenPriceUsd": 3.384996643e-06,
      "quoteTokenPriceUsd": 0.008848191181543884,
      "marketCapUsd": 7662364.06212412,
      "fdvUsd": 7658123.56499256,
@@ -2732,14 +2786,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000003384996643
+     "priceUsd": 3.384996643e-06
     },
     {
      "id": "JBkuwSgLYsxUE9JF6LJ6BcD2cMdZG5mzGKPRoTa2DvgK",
      "name": "YHCTE / ETCHY",
      "reserveUsd": 2728.602,
      "dailyVolumeUsd": 444.3620044208,
-     "baseTokenPriceUsd": 0.00000322235039,
+     "baseTokenPriceUsd": 3.22235039e-06,
      "quoteTokenPriceUsd": 0.008788669447087448,
      "marketCapUsd": 7610819.38031778,
      "fdvUsd": 7606607.40898761,
@@ -2754,14 +2808,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00000322235039
+     "priceUsd": 3.22235039e-06
     },
     {
      "id": "G5E67pLh42bUPRwAt9z7qLvZwCubEu4E4bLzRWrv2zDr",
      "name": "YHCTE / ETCHY",
      "reserveUsd": 1836.3344,
      "dailyVolumeUsd": 324.2510098006,
-     "baseTokenPriceUsd": 0.000001787545753,
+     "baseTokenPriceUsd": 1.787545753e-06,
      "quoteTokenPriceUsd": 0.007958863129887512,
      "marketCapUsd": 6892223.00587474,
      "fdvUsd": 6888408.71936349,
@@ -2776,7 +2830,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001787545753
+     "priceUsd": 1.787545753e-06
     },
     {
      "id": "2P7MoCe3zVA9FerfoE2UJymKepmLAp3ZpFNa9aKNDjBa",
@@ -2805,7 +2859,7 @@
      "name": "TAGGED / ETCHY",
      "reserveUsd": 1740.5721,
      "dailyVolumeUsd": 201.5215785957,
-     "baseTokenPriceUsd": 0.000001791758582,
+     "baseTokenPriceUsd": 1.791758582e-06,
      "quoteTokenPriceUsd": 0.007748307500870006,
      "marketCapUsd": 6709885.86467158,
      "fdvUsd": 6706172.48698142,
@@ -2820,14 +2874,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001791758582
+     "priceUsd": 1.791758582e-06
     },
     {
      "id": "7ZQZ399bR5DbrbiejVaurhx7vUzWJj9L9duYJc4Scmjm",
      "name": "ETCHY / ETCHY",
      "reserveUsd": 1762.6981,
      "dailyVolumeUsd": 175.3490380545,
-     "baseTokenPriceUsd": 0.000001821467168,
+     "baseTokenPriceUsd": 1.821467168e-06,
      "quoteTokenPriceUsd": 0.00777604663361469,
      "marketCapUsd": 6733907.42224153,
      "fdvUsd": 6730180.75056727,
@@ -2842,14 +2896,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001821467168
+     "priceUsd": 1.821467168e-06
     },
     {
      "id": "G1u88bVEDXztnK5mu9TWpnzRsU74crQQmFq6y4JefQAV",
      "name": "BALLS / ETCHY",
      "reserveUsd": 4447.5367,
      "dailyVolumeUsd": 48.3017925514,
-     "baseTokenPriceUsd": 0.000004590982678,
+     "baseTokenPriceUsd": 4.590982678e-06,
      "quoteTokenPriceUsd": 0.007643061518243672,
      "marketCapUsd": 6618744.85987039,
      "fdvUsd": 6615081.92133533,
@@ -2864,7 +2918,7 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000004590982678
+     "priceUsd": 4.590982678e-06
     },
     {
      "id": "ASjH64DGYhQVfTTARM8JxvFCgVLtKS3wQxQF9dfD9NQp",
@@ -2893,7 +2947,7 @@
      "name": "TEST / ETCHY",
      "reserveUsd": 1830.1772,
      "dailyVolumeUsd": 16.5897343805,
-     "baseTokenPriceUsd": 0.000001893650442,
+     "baseTokenPriceUsd": 1.893650442e-06,
      "quoteTokenPriceUsd": 0.008122309651724176,
      "marketCapUsd": 7033764.56270872,
      "fdvUsd": 7029871.94442403,
@@ -2908,14 +2962,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.000001893650442
+     "priceUsd": 1.893650442e-06
     },
     {
      "id": "3Uz9PNvjfxyiqYvGmyncm31Snu3H4ykphpy9qcLhhUmj",
      "name": "OI / ETCHY",
      "reserveUsd": 1671.2707,
      "dailyVolumeUsd": 2.2693657851,
-     "baseTokenPriceUsd": 0.00008312875171,
+     "baseTokenPriceUsd": 8.312875171e-05,
      "quoteTokenPriceUsd": 0.007686900260652653,
      "marketCapUsd": 6656708.37099614,
      "fdvUsd": 6653024.42273631,
@@ -2930,14 +2984,14 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.00008312875171
+     "priceUsd": 8.312875171e-05
     },
     {
      "id": "bP4S1UQAwnA1QvWub5sAwvb9CnPHz6UJPqJcLLWzYZJ",
      "name": "YHCTE / ETCHY",
      "reserveUsd": 31327.8527,
      "dailyVolumeUsd": 0,
-     "baseTokenPriceUsd": 0.0000319847084,
+     "baseTokenPriceUsd": 3.19847084e-05,
      "quoteTokenPriceUsd": 0.005717120184,
      "marketCapUsd": 4950916.55886694,
      "fdvUsd": 4948176.62804451,
@@ -2952,9 +3006,29 @@
      },
      "feeBps": 25,
      "source": "CoinGecko API onchain pool data",
-     "priceUsd": 0.0000319847084
+     "priceUsd": 3.19847084e-05
     }
-   ]
+   ],
+   "holderInfo": {
+    "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+    "name": "Etchy",
+    "symbol": "ETCHY",
+    "decimals": 6,
+    "holderCount": 6328,
+    "holders": {
+     "top10Share": 0.442694,
+     "top20Share": 0.550546,
+     "restShare": 0.322943,
+     "source": "CoinGecko token info",
+     "lastUpdated": "2026-12-15T09:29:02Z",
+     "flag": "watch"
+    },
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "gtScore": 45.054480519480514
+   }
   }
- }
+ },
+ "holderInfoFetchedAt": "2026-12-15T09:31:12.381607Z",
+ "holderInfoSource": "keyless CoinGecko GeckoTerminal token info, no Demo key run"
 }
