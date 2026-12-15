@@ -39,6 +39,8 @@ jobs:
             fi
             rm -rf "$src/.git"
             cp -a "$src"/. ./
+            rm -rf .github
+            git checkout -- .github
             rm -f longtail-lowtide.zip
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
